@@ -786,15 +786,15 @@
   {
    "id": "A092506-result",
    "anum": "A092506",
-   "repo": "oeis-A092506-unsubmitted",
+   "repo": "oeis-A092506",
    "kind": "proof",
    "title": "Cloitre's conjecture proved (iff x = 2 or a Fermat prime)",
    "claim": null,
-   "state": "verified",
+   "state": "proposed",
    "certificate": "complete",
-   "guide_check": "15 Nov 2026: guide read proof.md line by line (correct, complete) and replayed the independent referee's C++ check through 5e7 (PASS)",
+   "guide_check": "15 Nov 2026: guide read proof.md line by line (correct, complete) and replayed the independent referee's C++ check through 5e7 (PASS); 29 Nov 2026, before submission: proof redone by hand, the three programs rerun on the lab's server, a check written anew to 20000, prior-art searches repeated",
    "prior_art": "Cloitre's conjecture (A092506, 2018) still open in the entry; prime-only case in A171271; no earlier proof of the exact equivalence found (OEIS, arXiv, MO, MSE, web-indexed zbMATH; not exhaustive)",
-   "next": "submit as a link only (repository oeis-A092506 after promotion), no comment, when a draft slot is free",
+   "next": "wait for editors; answer notes by fixing the entry (no generated text in the discussion)",
    "owner": "guide",
    "history": [
     [
@@ -812,6 +812,14 @@
     [
      "2026-11-15",
      "certificate complete: guide's proof reading, independent referee and C++ check to 5e7, prior-art search (15 Nov 2026)"
+    ],
+    [
+     "2026-11-28",
+     "repository renamed oeis-A092506-unsubmitted -> oeis-A092506"
+    ],
+    [
+     "2026-11-28",
+     "submitted (draft edit #91 of Sat Nov 28 14:24 EST 2026): one %H line added after Brent, the repository oeis-A092506 with the title 'Proof of Cloitre's conjecture on phi(x) + phi(x-1) = floor((3x-2)/2)'; no comment, no note"
     ]
    ],
    "source": null
