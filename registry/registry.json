@@ -243,13 +243,13 @@
    "anum": "A399138",
    "repo": "oeis-A399138",
    "kind": "bounds",
-   "title": "upper bound for a(7): a(7) <= 97 reported by Edd Withers (25 Nov 2026); a(7) <= 91 by our own runs",
-   "claim": "a(7) <= 91",
+   "title": "upper bound for a(7): a(7) <= 97 reported by Edd Withers (25 Nov 2026); a(7) <= 90 by our own runs",
+   "claim": "a(7) <= 90",
    "state": "verified",
    "certificate": "complete",
-   "guide_check": "producers: the guide's own SAT encoders (size constraint; from 94 points down also the count of full coordinate planes), CaDiCaL 1.7.3, every DRAT proof checked with drat-trim (upstream commit 2e3b2dc), 92 points as 343 cases; independent check: a ChatGPT agent's exhaustive full-planes search with an exact completion search for 92 points (thread verify-a399138-a7-upper, three deliveries), read line by line, rebuilt and rerun by the guide with the same counters; Withers's CNF for 98 points equals the guide's clause for clause",
+   "guide_check": "producers: the guide's own SAT encoders (size constraint; from 94 points down the count of full planes; for 91 points planes with 14 and at least 13 points), CaDiCaL 1.7.3, every DRAT proof checked with drat-trim (upstream commit 2e3b2dc); 92 points as 343 cases, 91 points as 511 + 343 cases; controls against brute force on small grids. Independent check: a ChatGPT agent's exhaustive searches over planar solutions (thread verify-a399138-a7-upper, four deliveries), read line by line, rebuilt and rerun by the guide with the same counters; the guide's case-by-case control of its last program on small grids agrees. Withers's CNF for 98 points equals the guide's clause for clause",
    "prior_art": "a(7) <= 97: Edd Withers, https://github.com/elder-plinius/V3R1T4S/pull/1207 (20 Nov 2026), reported by e-mail on 25 Nov 2026; no earlier bound below 2 n^2 = 98 found (PRIOR-ART.md, searches of 29 Nov 2026)",
-   "next": "OEIS edit without a comment (Alex, 29 Nov 2026): the repository link with the bound in its title, the certificate as an uploaded file if needed; one edit with the final number: the guide's run for 91 points and the agent's independent run are in progress (a(7) <= 90 if both end with no set); Withers's name in the entry only with his consent (asked by e-mail on 29 Nov 2026)",
+   "next": "OEIS edit without a comment (Alex, 29 Nov 2026): the title of the repository link gets the bound; then watch the draft. Withers's name in the entry only with his consent (asked by e-mail on 29 Nov 2026). Not tried: 90 points",
    "owner": "guide",
    "history": [
     [
@@ -267,6 +267,10 @@
     [
      "2026-11-28",
      "certificate complete for a(7) <= 91: no 94-, 93-, 92-point set by the guide's SAT runs with the plane lemma (checked proofs; 92 points as 343 cases) and by the agent's second and third deliveries (rerun by the guide with the same counters)"
+    ],
+    [
+     "2026-11-28",
+     "certificate complete for a(7) <= 90: no 91-point set by the guide's SAT runs (854 cases, checked proofs) and by the agent's fourth delivery (35 cases, rerun by the guide with the same counters)"
     ]
    ],
    "source": "https://github.com/elder-plinius/V3R1T4S/pull/1207"
