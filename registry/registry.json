@@ -361,11 +361,11 @@
    "kind": "link",
    "title": "link to the repository (orbit-sum check of a(20))",
    "claim": null,
-   "state": "proposed",
+   "state": "approved",
    "certificate": "complete",
    "guide_check": "collinearity of all 118057 representatives and orbit sums checked by the guide; n = 20 part identical to the current database (all_known_solutions, 2026-10-28, n <= 78)",
    "prior_art": null,
-   "next": "submit when a slot is free (one %H line: the repository with the orbit-sum check of a(20)); low priority",
+   "next": "none: the link is in the entry",
    "owner": "guide",
    "history": [
     [
@@ -375,6 +375,10 @@
     [
      "2026-11-15",
      "submitted: one %H line, the repository oeis-A000755 (link text = repository page title), between Guy and Riley"
+    ],
+    [
+     "2026-11-28",
+     "approved: the live entry (revision #57 of 19 Nov 2026) has the link to the repository; no open draft (seen 29 Nov 2026 WITA)"
     ]
    ],
    "source": null
