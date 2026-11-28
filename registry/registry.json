@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-28",
  "rules": "../RULES.md",
  "records": [
   {
@@ -216,7 +216,7 @@
    "kind": "correction",
    "title": "delete our false comment on layer profiles; witness file n = 1..11 (a(9) >= 116, a(10) >= 138, a(11) >= 164)",
    "claim": null,
-   "state": "proposed",
+   "state": "approved",
    "certificate": "complete",
    "guide_check": "nonuniform 40-point n = 5 optimum and all witnesses checked with the guide's own code (no3d.py)",
    "prior_art": null,
@@ -230,6 +230,10 @@
     [
      "2026-11-13",
      "submitted: false layer-profile comment deleted; witness file a399138_1.txt (n = 1..11); repository link"
+    ],
+    [
+     "2026-11-28",
+     "approved: the live entry (revision #43 of 18 Nov 2026) has the witness file and no layer-profile comment; no open draft (seen 28 Nov 2026)"
     ]
    ],
    "source": null
@@ -241,11 +245,11 @@
    "kind": "bounds",
    "title": "upper bound for a(7): a(7) <= 97 reported by Edd Withers (25 Nov 2026); a(7) <= 94 by our own runs",
    "claim": "a(7) <= 94",
-   "state": "candidate",
-   "certificate": "none",
-   "guide_check": "own encoder written from the definition; Withers's CNF for 98 points equals the guide's clause for clause; no 98-, 97-, 96-, 95-point set by CaDiCaL 1.7.4, each DRAT proof checked with drat-trim (upstream commit 2e3b2dc); calibrated on n = 3, 4, 5",
-   "prior_art": "a(7) <= 97: Edd Withers, pull request https://github.com/elder-plinius/V3R1T4S/pull/1207 (20 Nov 2026), reported to us by e-mail on 25 Nov 2026; no earlier bound below 2 n^2 = 98 known to us; our own search still to be recorded in PRIOR-ART.md",
-   "next": "independent recount by a ChatGPT agent (thread verify-a399138-a7-upper, task in verification/chatgpt/2026-11-29-a7-upper); runs for 94 and 93 points; certificate; reply to Withers; an OEIS edit only after that, a comment only in Alex's own words",
+   "state": "verified",
+   "certificate": "complete",
+   "guide_check": "producer: the guide's own encoder with a size constraint, CaDiCaL 1.7.3, each DRAT proof checked with drat-trim (upstream commit 2e3b2dc); independent check: a ChatGPT agent's exhaustive full-planes search (thread verify-a399138-a7-upper), read line by line, rebuilt and rerun by the guide with the same results; Withers's CNF for 98 points equals the guide's clause for clause",
+   "prior_art": "a(7) <= 97: Edd Withers, https://github.com/elder-plinius/V3R1T4S/pull/1207 (20 Nov 2026), reported by e-mail on 25 Nov 2026; no earlier bound below 2 n^2 = 98 found (PRIOR-ART.md, searches of 29 Nov 2026)",
+   "next": "OEIS edit without a comment (Alex, 29 Nov 2026): the repository link with the bound in its title, the certificate as an uploaded file if needed; after the run for 94 points has ended; Withers's name in the entry only with his consent (asked by e-mail on 29 Nov 2026)",
    "owner": "guide",
    "history": [
     [
@@ -255,6 +259,10 @@
     [
      "2026-11-29",
      "guide's own runs with checked proofs: no 98-, 97-, 96-, 95-point set; task for a ChatGPT agent issued"
+    ],
+    [
+     "2026-11-28",
+     "certificate complete: no 98-, 97-, 96-, 95-point set by the guide's SAT runs with checked proofs and by a ChatGPT agent's independent exhaustive search; reply sent to Edd Withers"
     ]
    ],
    "source": "https://github.com/elder-plinius/V3R1T4S/pull/1207"
