@@ -107,9 +107,7 @@ def cmd_check(reg, remote=False):
             errs.append(f"{r['id']}: state {r['state']} needs a repository")
     remote_names = None
     if remote:
-        out = subprocess.run(["gh", "repo", "list", OWNER, "--limit", "300", "--json", "name,visibility"],
-                             capture_output=True, text=True, check=True).stdout
-        remote_names = {x["name"]: x["visibility"] for x in json.loads(out)}
+        remote_names = github_repos()
     for repo, recs in sorted(by_repo(reg).items()):
         rx = expected_name(recs)
         if not re.match(rx, repo):
@@ -194,12 +192,52 @@ def cmd_event(reg, rid, state, note):
     print(rid, "->", state)
 
 
+def _github_api(method, path, data=None):
+    """GitHub REST call for machines without `gh`: the token comes from GH_TOKEN or from git's credential helper."""
+    import os, urllib.request
+    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if not token:
+        out = subprocess.run(["git", "credential", "fill"], input="protocol=https\nhost=github.com\n\n",
+                             capture_output=True, text=True, check=True).stdout
+        token = next(l[9:] for l in out.splitlines() if l.startswith("password="))
+    req = urllib.request.Request("https://api.github.com" + path, method=method,
+                                 data=json.dumps(data).encode() if data is not None else None,
+                                 headers={"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json",
+                                          "User-Agent": "athanor-registry"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)
+
+
+def github_repos():
+    import shutil
+    if shutil.which("gh"):
+        out = subprocess.run(["gh", "repo", "list", OWNER, "--limit", "300", "--json", "name,visibility"],
+                             capture_output=True, text=True, check=True).stdout
+        return {x["name"]: x["visibility"] for x in json.loads(out)}
+    names, page = {}, 1
+    while True:
+        chunk = _github_api("GET", f"/user/repos?per_page=100&page={page}&affiliation=owner")
+        names.update({x["name"]: x["visibility"].upper() for x in chunk if x["owner"]["login"] == OWNER})
+        if len(chunk) < 100:
+            return names
+        page += 1
+
+
+def github_rename(repo, new):
+    import shutil
+    if shutil.which("gh"):
+        subprocess.run(["gh", "repo", "rename", new, "--repo", f"{OWNER}/{repo}", "--yes"], check=True)
+    else:
+        got = _github_api("PATCH", f"/repos/{OWNER}/{repo}", {"name": new})
+        assert got["name"] == new, got.get("name")
+
+
 def cmd_promote(reg, repo, anum):
     assert re.fullmatch(r"A\d{6}", anum), anum
     new = f"oeis-{anum}"
     src, dst = SCI / repo, SCI / new
     assert src.exists() and not dst.exists(), (src, dst)
-    subprocess.run(["gh", "repo", "rename", new, "--repo", f"{OWNER}/{repo}", "--yes"], check=True)
+    github_rename(repo, new)
     src.rename(dst)
     subprocess.run(["git", "-C", str(dst), "remote", "set-url", "origin", f"https://github.com/{OWNER}/{new}.git"], check=True)
     for r in reg["records"]:
