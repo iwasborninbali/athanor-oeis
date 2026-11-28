@@ -1207,11 +1207,11 @@
    "kind": "reference",
    "title": "Roney-Dougal and Tracey, arXiv:2503.05416",
    "claim": null,
-   "state": "candidate",
+   "state": "verified",
    "certificate": "complete",
-   "guide_check": null,
+   "guide_check": "29 Nov 2026: the guide read Theorem 1 of arXiv:2503.05416v1 himself (quoted in the certificate); the live entry (revision #71) and A000638 do not cite the paper",
    "prior_art": "independent referee 15 Nov 2026: Roney-Dougal and Tracey, arXiv:2503.05416, Theorem 1 gives the asymptotic rate; the live entry does not cite it",
-   "next": "guide: read Theorem 1 of arXiv:2503.05416 myself; then complete the certificate (referee verdict: complete)",
+   "next": "submit as one %H line (the preprint), no comment, when a draft slot is free",
    "owner": "guide",
    "history": [
     [
@@ -1221,6 +1221,10 @@
     [
      "2026-11-13",
      "repository built (core c6)"
+    ],
+    [
+     "2026-11-28",
+     "certificate complete: Theorem 1 of arXiv:2503.05416 read by the guide; the reference is missing from the entry"
     ]
    ],
    "source": null
@@ -1258,11 +1262,11 @@
    "kind": "reference",
    "title": "Minevich et al., arXiv:2411.02251",
    "claim": null,
-   "state": "candidate",
+   "state": "verified",
    "certificate": "complete",
-   "guide_check": null,
+   "guide_check": "29 Nov 2026: the guide read Section VII, Theorem 3 of arXiv:2411.02251v1 himself (quoted in the certificate); the live entry (revision #56) has no links and states the zero region as a conjecture",
    "prior_art": "independent referee 15 Nov 2026: Minevich, Cunningham, Karan and Gyllinsky, arXiv:2411.02251v1, Section VII, Theorem 3 proves the zero region and the two configurations; the entry states them but labels the zero region conjectural and does not cite the proof",
-   "next": "guide: read Section VII, Theorem 3 of arXiv:2411.02251 myself; then complete the certificate (referee verdict: complete)",
+   "next": "submit as one %H line (the preprint), no comment, when a draft slot is free",
    "owner": "guide",
    "history": [
     [
@@ -1272,6 +1276,10 @@
     [
      "2026-11-13",
      "repository built (core c6)"
+    ],
+    [
+     "2026-11-28",
+     "certificate complete: Theorem 3 of arXiv:2411.02251 read by the guide; the reference is missing from the entry"
     ]
    ],
    "source": null
