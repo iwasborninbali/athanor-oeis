@@ -193,9 +193,9 @@
    "claim": "1, 8, 16, 28, 40, 64",
    "state": "approved",
    "certificate": "partial",
-   "guide_check": "all witnesses rechecked with the guide's own code; the upper bounds a(5) <= 40 and a(6) <= 64 rest on SAT runs without retained proof traces (found by core c7)",
+   "guide_check": "all witnesses rechecked with the guide's own code; upper bounds: a(3) <= 16, a(4) <= 28 and a(5) <= 40 have DRAT proofs checked by drat-trim from the guide's separately written encoders (29 Nov 2026; n = 5 as 715 cases by deficit profile; CERTIFICATE.md, second section); a(6) <= 64 still rests on SAT runs without retained proof traces (gap found by core c7)",
    "prior_art": null,
-   "next": "a(5) <= 40 with checked proofs: in progress on 29 Nov 2026 (41 points at n = 5 as 715 cases by the deficit profile of one direction, encode_card_levels.py; 714 UNSATISFIABLE with VERIFIED proofs, the last one running); then certificate section. a(6) <= 64: not done; measured on 29 Nov: with the profiles of two directions fixed the balanced cases (2,1,1,1,1,1) give no answer in 100 s, so it needs the profiles of all three directions (with the grid's symmetries: about 10 triples) and sub-cases naming the deficient lines, as for 91 points at n = 7; or a ChatGPT agent's recount",
+   "next": "a(6) <= 64 with checked proofs: not done. Measured on 29 Nov 2026: with the deficit profiles of two directions given the balanced cases (2,1,1,1,1,1) of the 65-point question give no answer in 100 s; it needs the profiles of all three directions (with the grid's symmetries: about 10 triples) and sub-cases naming the deficient lines, as for 91 points at n = 7; or a ChatGPT agent's recount",
    "owner": "guide",
    "history": [
     [
@@ -205,6 +205,10 @@
     [
      "2026-11-13",
      "gap found: upper-bound proofs for n = 5, 6 not retained"
+    ],
+    [
+     "2026-11-28",
+     "upper bounds a(3) <= 16, a(4) <= 28, a(5) <= 40 now with checked DRAT proofs (the guide's encoders; n = 5 as 715 cases); the gap that remains is a(6) <= 64"
     ]
    ],
    "source": null
