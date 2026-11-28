@@ -245,7 +245,7 @@
    "kind": "bounds",
    "title": "upper bound for a(7): a(7) <= 97 reported by Edd Withers (25 Nov 2026); a(7) <= 90 by our own runs",
    "claim": "a(7) <= 90",
-   "state": "proposed",
+   "state": "reviewed",
    "certificate": "complete",
    "guide_check": "producers: the guide's own SAT encoders (size constraint; from 94 points down the count of full planes; for 91 points planes with 14 and at least 13 points), CaDiCaL 1.7.3, every DRAT proof checked with drat-trim (upstream commit 2e3b2dc); 92 points as 343 cases, 91 points as 511 + 343 cases; controls against brute force on small grids. Independent check: a ChatGPT agent's exhaustive searches over planar solutions (thread verify-a399138-a7-upper, four deliveries), read line by line, rebuilt and rerun by the guide with the same counters; the guide's case-by-case control of its last program on small grids agrees. Withers's CNF for 98 points equals the guide's clause for clause",
    "prior_art": "a(7) <= 97: Edd Withers, https://github.com/elder-plinius/V3R1T4S/pull/1207 (20 Nov 2026), reported by e-mail on 25 Nov 2026; no earlier bound below 2 n^2 = 98 found (PRIOR-ART.md, searches of 29 Nov 2026)",
@@ -275,6 +275,10 @@
     [
      "2026-11-28",
      "submitted (draft edit #44 of Sat Nov 28 14:24 EST 2026): one %H line changed, the repository link's title now ends '; computer-assisted proof that a(7) <= 90'; no comment, no note"
+    ],
+    [
+     "2026-11-28",
+     "reviewed by Michel Marcus (edit #46 of Sat Nov 28 14:44 EST 2026): no change to our text, no note"
     ]
    ],
    "source": "https://github.com/elder-plinius/V3R1T4S/pull/1207"
