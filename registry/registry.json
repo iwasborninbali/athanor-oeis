@@ -195,7 +195,7 @@
    "certificate": "partial",
    "guide_check": "all witnesses rechecked with the guide's own code; the upper bounds a(5) <= 40 and a(6) <= 64 rest on SAT runs without retained proof traces (found by core c7)",
    "prior_art": null,
-   "next": "independent recheck of the upper bounds a(5) <= 40, a(6) <= 64 (a SAT run with a DRAT proof, or a ChatGPT agent recount)",
+   "next": "independent recheck of the upper bounds a(5) <= 40, a(6) <= 64 (a SAT run with a DRAT proof, or a ChatGPT agent recount). Tried on 29 Nov 2026: 41 points at n = 5 as one formula, plain (tools/a7_upper/encode_card.py) and with plane levels (encode_card_levels.py, J = 3): no answer in 7200 s each (CaDiCaL 1.7.3, one core); so it needs a case split with a proof per case (the original runs used 256 + 560 cases with symmetry at n = 5), or an agent's recount",
    "owner": "guide",
    "history": [
     [
