@@ -235,6 +235,31 @@
    "source": null
   },
   {
+   "id": "A399138-a7-upper",
+   "anum": "A399138",
+   "repo": "oeis-A399138",
+   "kind": "bounds",
+   "title": "upper bound for a(7): a(7) <= 97 reported by Edd Withers (25 Nov 2026); a(7) <= 94 by our own runs",
+   "claim": "a(7) <= 94",
+   "state": "candidate",
+   "certificate": "none",
+   "guide_check": "own encoder written from the definition; Withers's CNF for 98 points equals the guide's clause for clause; no 98-, 97-, 96-, 95-point set by CaDiCaL 1.7.4, each DRAT proof checked with drat-trim (upstream commit 2e3b2dc); calibrated on n = 3, 4, 5",
+   "prior_art": "a(7) <= 97: Edd Withers, pull request https://github.com/elder-plinius/V3R1T4S/pull/1207 (20 Nov 2026), reported to us by e-mail on 25 Nov 2026; no earlier bound below 2 n^2 = 98 known to us; our own search still to be recorded in PRIOR-ART.md",
+   "next": "independent recount by a ChatGPT agent (thread verify-a399138-a7-upper, task in verification/chatgpt/2026-11-29-a7-upper); runs for 94 and 93 points; certificate; reply to Withers; an OEIS edit only after that, a comment only in Alex's own words",
+   "owner": "guide",
+   "history": [
+    [
+     "2026-11-25",
+     "letter from Edd Withers: no 98-point set, a(7) <= 97"
+    ],
+    [
+     "2026-11-29",
+     "guide's own runs with checked proofs: no 98-, 97-, 96-, 95-point set; task for a ChatGPT agent issued"
+    ]
+   ],
+   "source": "https://github.com/elder-plinius/V3R1T4S/pull/1207"
+  },
+  {
    "id": "A280537-a12",
    "anum": "A280537",
    "repo": "oeis-A280537",
