@@ -1396,15 +1396,15 @@
   {
    "id": "A007540-reference",
    "anum": "A007540",
-   "repo": null,
+   "repo": "oeis-A007540-unsubmitted",
    "kind": "reference",
-   "title": "Lerch 1905 / Sondow 2014 (via A197632)",
+   "title": "the Ordowski-Resta power-sum line is Lerch's formula (1905), stated in Sondow's linked paper",
    "claim": null,
-   "state": "idea",
-   "certificate": "none",
-   "guide_check": null,
-   "prior_art": null,
-   "next": "29 Nov 2026 (guide): the Ordowski-Resta line is a theorem, a direct consequence of Lerch's formula (sum of Fermat quotients = Wilson quotient mod p), which is in Sondow's paper already linked from the entry; the live entry (revision #157) still says 'Conjecture'. To do: read Sondow's statement of Lerch's formula, write the three-line derivation and a numerical check, make the repository, then one %H link with a telling title; no comment",
+   "state": "verified",
+   "certificate": "complete",
+   "guide_check": "29 Nov 2026: Sondow's statement of Lerch's formula read (arXiv:1110.3113v5, Section 2, formula (3)); the one-line derivation written (proof.md); numerical control for the 429 odd primes below 3000 (the sum is p - 1 mod p^2 exactly at 5, 13, 563); live entry (revision #157) still says 'Conjecture'",
+   "prior_art": "Lerch (Math. Ann. 60, 1905) through Sondow (CANT 2011/2012, Springer 2014; already linked from A007540); nothing new",
+   "next": "ready: one %H link to the repository after promotion (title to say: the power-sum criterion of 2018 is Lerch's formula of 1905); no comment; when a draft slot is free",
    "owner": "guide",
    "history": [
     [
@@ -1414,6 +1414,10 @@
     [
      "2026-11-13",
      "core c6: reference already present; no repository"
+    ],
+    [
+     "2026-11-29",
+     "repository made; source read, derivation written, numerical control (29 Nov 2026 WITA)"
     ]
    ],
    "source": null
