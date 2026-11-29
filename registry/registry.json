@@ -797,11 +797,11 @@
    "kind": "correction",
    "title": "formula a(n) = A078607(n) + 2 fails at n = 777451915729368",
    "claim": null,
-   "state": "candidate",
+   "state": "superseded",
    "certificate": "complete",
    "guide_check": "15 Nov 2026: guide replayed the independent referee's interval-arithmetic check (witness PASS, exact scan to n = 5000 PASS)",
-   "prior_art": "Best and te Riele, Math. Centrum report NW 23/76 (1976) give the same pair; Guy, UPINT D7; A078607 prints A078607(777451915729368) = 1121626023352384 (Hasler 2013); A332101 already notes the possible exception at this index",
-   "next": "on hold with doubts (owner, 15 Nov 2026: every correction is valuable; decide later); see doubt",
+   "prior_art": "Best and te Riele (1976) for the pair; Mehdi-Nezhad and Rahimi, arXiv:2611.28637 (21 Nov 2026), Remark 10, prove the exception and determine all exceptions below 0.69*10^399; both entries link that preprint since 27 Nov 2026",
+   "next": "nothing: superseded; the repository stays as an independent check of the first exception",
    "owner": "guide",
    "history": [
     [
@@ -823,10 +823,13 @@
     [
      "2026-11-15",
      "owner 15 Nov 2026: no correction is too small; back to candidate, on hold with the doubts recorded"
+    ],
+    [
+     "2026-11-29",
+     "the live entries (A332101 #50, A078607 #46, both of 27 Nov 2026) now link Mehdi-Nezhad and Rahimi, arXiv:2611.28637, whose Remark 10 proves the exception at n = 777451915729368 and more; read by the guide on 29 Nov 2026; nothing of ours to add"
     ]
    ],
-   "source": null,
-   "doubt": "the pair is published by Best and te Riele (Math. Centrum NW 23/76, 1976; Guy UPINT D7) and A078607 prints A078607(777451915729368); A332101 already mentions a possible exception at this index. Open question: is a link to our certified check (with the 1976 source credited) still useful to readers of A332101, whose formula is stated as 'it appears'?"
+   "source": null
   },
   {
    "id": "A092506-result",
@@ -1132,11 +1135,11 @@
    "kind": "link",
    "title": "pointer to the A332101 counterexample (Hasler's 'it appears' comment)",
    "claim": null,
-   "state": "idea",
+   "state": "superseded",
    "certificate": "partial",
    "guide_check": null,
-   "prior_art": null,
-   "next": "on hold with doubts (owner, 15 Nov 2026: every correction is valuable; decide later); see doubt",
+   "prior_art": "Best and te Riele (1976) for the pair; Mehdi-Nezhad and Rahimi, arXiv:2611.28637 (21 Nov 2026), Remark 10, prove the exception and determine all exceptions below 0.69*10^399; both entries link that preprint since 27 Nov 2026",
+   "next": "nothing: superseded; the repository stays as an independent check of the first exception",
    "owner": "guide",
    "history": [
     [
@@ -1150,11 +1153,14 @@
     [
      "2026-11-15",
      "owner 15 Nov 2026: no correction is too small; back to candidate, on hold with the doubts recorded"
+    ],
+    [
+     "2026-11-29",
+     "depended on A332101-result; A078607 already links the preprint"
     ]
    ],
    "source": null,
-   "see_repo": "oeis-A332101-unsubmitted",
-   "doubt": "depends on A332101-result; A078607 already prints the value"
+   "see_repo": "oeis-A332101-unsubmitted"
   },
   {
    "id": "A081978-correction",
