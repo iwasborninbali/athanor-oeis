@@ -1060,11 +1060,11 @@
    "kind": "correction",
    "title": "hypothesis of Oct 09 2011 false as worded (example in A193802)",
    "claim": null,
-   "state": "candidate",
+   "state": "not-for-oeis",
    "certificate": "partial",
-   "guide_check": "15 Nov 2026: guide replayed the referee's checks (PASS)",
-   "prior_art": "the 14-mark length-68 ruler is historically established; it does not disprove Luschny's conjectures as historically stated (independent referee, 15 Nov 2026)",
-   "next": "on hold with doubts (owner, 15 Nov 2026: every correction is valuable; decide later); see doubt",
+   "guide_check": "29 Nov 2026: the guide checked the ruler (14 marks, length 68, complete; not one of the three Wichmann types with 13 segments) and read A193802, where the author of the hypothesis records the same ruler as a non-Wichmann optimal ruler (22 Oct 2011)",
+   "prior_art": "Peter Luschny, A193802 (2011), example line: the same ruler",
+   "next": "nothing: the fact is already in the OEIS from the hypothesis' author; the comment's evident meaning (the optimal length is a Wichmann length) is not contradicted; a rewording would be comment text on another contributor's line",
    "owner": "guide",
    "history": [
     [
@@ -1086,10 +1086,13 @@
     [
      "2026-11-15",
      "owner 15 Nov 2026: no correction is too small; back to candidate, on hold with the doubts recorded"
+    ],
+    [
+     "2026-11-29",
+     "the guide's decision of 29 Nov 2026 WITA: true but already recorded in A193802 by the author of the hypothesis; nothing to submit without a comment"
     ]
    ],
-   "source": null,
-   "doubt": "the 14-mark length-68 ruler is historically established; the referee says it does not disprove Luschny's conjectures as historically stated and did not certify optimality independently. Open question: what exactly the entry's hypothesis of 9 Oct 2011 says and whether our example contradicts its wording."
+   "source": null
   },
   {
    "id": "A064591-result",
@@ -1227,10 +1230,10 @@
    "claim": null,
    "state": "candidate",
    "certificate": "partial",
-   "guide_check": null,
+   "guide_check": "29 Nov 2026: Simkin's statement read (abstract), proof.md read and the arithmetic redone (the weak limit is alpha - 1: 0.939..0.945 by Simkin's own interval, 0.94400 by A359441; c = exp(alpha - 1) = 2.570), live entry (revision #335) compared: it has Simkin's theorem and the limit, and still shows 2.54 and 0.90 in Cloitre's line",
    "prior_art": "independent referee 15 Nov 2026: the logarithmic limit follows from Simkin's theorem and Stirling's formula; the converted constants were stated explicitly in 2025",
-   "next": "on hold with doubts (owner, 15 Nov 2026: every correction is valuable; decide later); see doubt",
-   "owner": "guide",
+   "next": "Alex: a short bracketed note on Cloitre's line in his own words (the weak conjecture holds with the constant A359441 - 1 = 0.944...; the strong one would need c = 2.570...), or nothing. The guide's view: worth one line; it cannot be a link",
+   "owner": "Alex",
    "history": [
     [
      "2026-11-12",
@@ -1242,7 +1245,7 @@
     ]
    ],
    "source": null,
-   "doubt": "not new; the refined bounds rely on Simkin's theorem, which the referee did not certify; the value is correcting the entry's constants (0.944 / 2.570 instead of 0.90 / 2.54)"
+   "doubt": "not new mathematics (a consequence of two lines already in the entry); it can only enter as comment text, which must be the author's own words"
   },
   {
    "id": "A023194-correction",
