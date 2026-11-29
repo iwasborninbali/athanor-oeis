@@ -19,3 +19,8 @@ s=s.replace('U cand=all&~(bit(r+1)-1);','U cand=all&~(bit(max(r+1,second_start))
 s=s.replace('cout<<"START root "<<j<<" index "<<r<<endl;', 'cout<<"START root "<<j<<" index "<<r<<" second range "<<second_start<<".."<<second_limit<<endl;')
 s=s.replace('int v=lo(avail);order[k]=v;', 'int v=lo(avail);if(pc(avail)>2&&pc(avail)<50){int d=pc(g[v]&avail);for(U t=avail&(avail-1);t&&d;t&=t-1){int w=lo(t),e=pc(g[w]&avail);if(e<d){v=w;d=e;}}}order[k]=v;')
 Path('cubic2plus.cpp').write_text(s)
+# Resume support with the original (cheaper) coloring, without graph peeling.
+s=Path('cubic2plus.cpp').read_text();base=Path('cubic2.cpp').read_text()
+s=s.replace(s[s.index('int color('):s.index('bool dfs(')],base[base.index('int color('):base.index('bool dfs(')])
+s=s.replace(s[s.index('// Peel vertices'):s.index('int order[125],colors[125],count=color')],'')
+Path('cubic2resume.cpp').write_text(s)
