@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "rules": "../RULES.md",
  "records": [
   {
@@ -192,10 +192,10 @@
    "title": "no three collinear in the n X n X n grid: a(1..6)",
    "claim": "1, 8, 16, 28, 40, 64",
    "state": "approved",
-   "certificate": "partial",
-   "guide_check": "all witnesses rechecked with the guide's own code; upper bounds: a(3) <= 16, a(4) <= 28 and a(5) <= 40 have DRAT proofs checked by drat-trim from the guide's separately written encoders (29 Nov 2026; n = 5 as 715 cases by deficit profile; CERTIFICATE.md, second section); a(6) <= 64 still rests on SAT runs without retained proof traces (gap found by core c7)",
+   "certificate": "complete",
+   "guide_check": "29 Nov 2026: witnesses for n = 1..11 (and the file attached in the OEIS) checked from the definition with the guide's own tools/check_witnesses_guide.py; upper bounds a(3) <= 16, a(4) <= 28, a(5) <= 40, a(6) <= 64 have DRAT proofs checked by drat-trim from the guide's separately written encoders (n = 3, 4: one formula each; n = 5: 715 cases by deficit profile; n = 6: 1728 cases, per direction a full plane or the order of the deficits 2,1,1,1,1,1), with an audit that rebuilds every n = 6 formula and controls on small grids and on the 64-point witness; CERTIFICATE.md, first three sections",
    "prior_art": null,
-   "next": "a(6) <= 64 with checked proofs: not done. Measured on 29 Nov 2026: with the deficit profiles of two directions given the balanced cases (2,1,1,1,1,1) of the 65-point question give no answer in 100 s; it needs the profiles of all three directions (with the grid's symmetries: about 10 triples) and sub-cases naming the deficient lines, as for 91 points at n = 7; or a ChatGPT agent's recount",
+   "next": "nothing open; not done: a ChatGPT agent's recount of the upper bounds for n = 5, 6 (the second program is the lab's earlier computation, which kept no proofs)",
    "owner": "guide",
    "history": [
     [
@@ -209,6 +209,10 @@
     [
      "2026-11-28",
      "upper bounds a(3) <= 16, a(4) <= 28, a(5) <= 40 now with checked DRAT proofs (the guide's encoders; n = 5 as 715 cases); the gap that remains is a(6) <= 64"
+    ],
+    [
+     "2026-11-29",
+     "a(6) <= 64 with checked DRAT proofs (1728 cases); the guide's witness check; certificate complete: the gap of 13 Nov is closed"
     ]
    ],
    "source": null
@@ -253,7 +257,7 @@
    "certificate": "complete",
    "guide_check": "producers: the guide's own SAT encoders (size constraint; from 94 points down the count of full planes; for 91 points planes with 14 and at least 13 points), CaDiCaL 1.7.3, every DRAT proof checked with drat-trim (upstream commit 2e3b2dc); 92 points as 343 cases, 91 points as 511 + 343 cases; controls against brute force on small grids. Independent check: a ChatGPT agent's exhaustive searches over planar solutions (thread verify-a399138-a7-upper, four deliveries), read line by line, rebuilt and rerun by the guide with the same counters; the guide's case-by-case control of its last program on small grids agrees. Withers's CNF for 98 points equals the guide's clause for clause",
    "prior_art": "a(7) <= 97: Edd Withers, https://github.com/elder-plinius/V3R1T4S/pull/1207 (20 Nov 2026), reported by e-mail on 25 Nov 2026; no earlier bound below 2 n^2 = 98 found (PRIOR-ART.md, searches of 29 Nov 2026)",
-   "next": "after approval (RULES 6): tag the repository and archive it at Zenodo (Alex's account); Withers's name in the entry only with his consent (asked by e-mail on 29 Nov 2026); not tried: 90 points",
+   "next": "after approval (RULES 6): tag the repository (done) and archive it at Zenodo (Alex's account); Withers's name in the entry: record A399138-withers-link; not tried: 90 points",
    "owner": "guide",
    "history": [
     [
@@ -290,6 +294,35 @@
     ]
    ],
    "source": "https://github.com/elder-plinius/V3R1T4S/pull/1207"
+  },
+  {
+   "id": "A399138-withers-link",
+   "anum": "A399138",
+   "repo": "oeis-A399138",
+   "kind": "reference",
+   "title": "link to Edd Withers's package for a(7) <= 97, under his name (credit for the first bound below 98)",
+   "claim": "a(7) <= 97 (Edd Withers, 20 Nov 2026)",
+   "state": "proposed",
+   "certificate": "complete",
+   "guide_check": "the package was read on 28 Nov 2026; its CNF for 98 points equals the guide's own clause for clause (compared again on 29 Nov with the file at the pinned commit) and the guide's DRAT proof is accepted by drat-trim against it; the pinned commit 0619155 is the head and only commit of pull request 1207; all 21 files fetched and checked against the package's SHA256SUMS (tools/a7_upper/fetch_withers_package.sh, log of 29 Nov 2026); certificate: third section of CERTIFICATE.md, verdict complete",
+   "prior_art": "his is the first bound below 2 n^2 = 98 that we know of (PRIOR-ART.md); he agreed by e-mail on 28 Nov 2026 to be named in the repository and the OEIS entry",
+   "next": "wait for editors; answer notes by fixing the entry (no generated text in the discussion); tell Edd Withers when it is approved or changed",
+   "owner": "guide",
+   "history": [
+    [
+     "2026-11-28",
+     "Edd Withers's e-mail (17:41 UTC): consent to be named, link pinned to the commit"
+    ],
+    [
+     "2026-11-29",
+     "pinned package fetched and checked; repository names him with the link (commit in oeis-A399138)"
+    ],
+    [
+     "2026-11-29",
+     "submitted (draft edit #48 of Sat Nov 28 20:07 EST 2026): one %H line added after the Weisstein line: 'Edd Withers, <pinned link> a(7) <= 97: the 7x7x7 no-three-in-line cube ceiling drops below 98, GitHub, 2026.'; no comment"
+    ]
+   ],
+   "source": "https://github.com/eddwithers/VeritasX/tree/0619155eb4a168f8634c083fa56d8b0069e8018c/known-knowns/no-three-collinear-cube-a399138/2026-11-20-anonymous-bacd0335-581ba695"
   },
   {
    "id": "A280537-a12",
