@@ -699,8 +699,8 @@
    "state": "candidate",
    "certificate": "partial",
    "guide_check": "rows equal the A398184 supporting file the guide checked",
-   "prior_art": "A398184 supporting file (ours)",
-   "next": "independent enumeration of rows n = 9 and 10 (the certificate's gap): the guide's own program from the definition, run at the lab's server after the Costas run frees the cores; then %N by the guide",
+   "prior_art": "search of 29 Nov 2026: partly-known. Least sizes and numbers of smallest maximal sets published (Aichholzer, Eppstein and Hainzl, arXiv:2203.13170, Table 1; A277433); the largest is A000755; row sums A398184 (ours); entries in between not found elsewhere. Control: our first nonzero entries of rows 2..10 equal Table 1",
+   "next": "independent enumeration of rows n = 9 and 10 (the certificate's gap; their first entries now agree with the published Table 1): the guide's own program, after the Costas run frees the cores; then %N by the guide, citing Aichholzer, Eppstein and Hainzl and A277433",
    "owner": "guide",
    "history": [
     [
@@ -710,6 +710,10 @@
     [
      "2026-11-13",
      "decided: worth a sequence (companion of A398580); low priority"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): partly-known. Least sizes and numbers of smallest maximal sets published (Aichholzer, Eppstein and Hainzl, arXiv:2203.13170, Table 1; A277433); the la"
     ]
    ],
    "source": null
@@ -721,11 +725,11 @@
    "kind": "new-sequence",
    "title": "no-three-in-line subsets of the n X n grid up to the symmetries of the square",
    "claim": "2, 6, 46, 667, 14066, 451720, 12713128, 514304337, 20987026978 (n = 1..9)",
-   "state": "verified",
+   "state": "not-for-oeis",
    "certificate": "complete",
    "guide_check": "own direct canonical-form count (d4orb.c) agrees for n = 1..9 (and reproduces A398172, A398184 to n = 9)",
-   "prior_art": "labelled counts A398172 (ours); A000769 counts 2n-point solutions only",
-   "next": "guide: write %N; queue as a new sequence (one at a time)",
+   "prior_art": "search of 29 Nov 2026: follows from A235453 (row sums plus one); nine terms of nine match",
+   "next": "none: not submitted as a new sequence (row sums of an existing entry)",
    "owner": "guide",
    "history": [
     [
@@ -735,6 +739,10 @@
     [
      "2026-11-13",
      "verified: guide count n = 1..9"
+    ],
+    [
+     "2026-11-29",
+     "29 Nov 2026: literature search, verdict follows: a(n) is one plus the row sum of A235453 (Heinrich Ludwig, 2014; complete rows n = 1..9); all nine terms match. Not submitted as a new sequence (the guide's decision); the agreement is kept as a control"
     ]
    ],
    "source": null
@@ -749,8 +757,8 @@
    "state": "verified",
    "certificate": "complete",
    "guide_check": "own direct canonical-form count (d4orb.c) agrees for n = 1..9 (and reproduces A398172, A398184 to n = 9)",
-   "prior_art": "labelled counts A398184 (ours)",
-   "next": "guide: write %N; queue as a new sequence (one at a time)",
+   "prior_art": "search of 29 Nov 2026: partly-known. Smallest sets up to symmetry published (Aichholzer, Eppstein and Hainzl, Table 1), largest are A000769; the totals not found elsewhere",
+   "next": "after the search: guide writes %N; references Aichholzer, Eppstein and Hainzl and A000769; queue as a new sequence (one at a time)",
    "owner": "guide",
    "history": [
     [
@@ -760,6 +768,10 @@
     [
      "2026-11-13",
      "verified: guide count n = 1..9"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): partly-known. Smallest sets up to symmetry published (Aichholzer, Eppstein and Hainzl, Table 1), largest are A000769; the totals not found elsewhere"
     ]
    ],
    "source": null
@@ -774,8 +786,8 @@
    "state": "candidate",
    "certificate": "partial",
    "guide_check": null,
-   "prior_art": "Austin Gibbons, github.com/AustinBGibbons/barnette RESULTS.md (July 2026), same table through 48 vertices; not in the OEIS",
-   "next": "independent census of the minimum for n = 28..46 (beyond the replayed range; plantri is an assumption to be stated or replaced); credit Gibbons; guide: write %N; after N7",
+   "prior_art": "search of 29 Nov 2026: known-missing. The whole table is in A. B. Gibbons's public repository (July 2026), with one more value (26 at 48 vertices); Chia and Ong's papers not read",
+   "next": "independent census of the minimum for the upper orders (plantri is an assumption to be stated or replaced); then a new sequence credited to Gibbons's computation (RULES 1.2); guide writes %N; after N7",
    "owner": "guide",
    "history": [
     [
@@ -785,6 +797,10 @@
     [
      "2026-11-13",
      "repository built (core c4); prior art found: Gibbons (July 2026)"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): known-missing. The whole table is in A. B. Gibbons's public repository (July 2026), with one more value (26 at 48 vertices); Chia and Ong's papers not"
     ]
    ],
    "source": "barnette"
