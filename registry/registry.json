@@ -907,13 +907,13 @@
    "anum": "A167809",
    "repo": "oeis-A167809-unsubmitted",
    "kind": "proof",
-   "title": "a(n) >= Catalan(n) proved (Dyck-path injection)",
+   "title": "a(n) >= Catalan(n): follows from Torelli (2006); complete proof and translation",
    "claim": null,
-   "state": "candidate",
+   "state": "verified",
    "certificate": "complete",
-   "guide_check": "answer reviewed by the guide on 12 Nov 2026 (tasks/README.md); repository write-up not yet re-read",
-   "prior_art": "Torelli, Increasing integer sequences and Goldbach's conjecture, RAIRO ITA 40 (2006): the Catalan lower bound follows by an elementary transformation (independent referee, 15 Nov 2026)",
-   "next": "on hold with doubts (owner, 15 Nov 2026: every correction is valuable; decide later); see doubt",
+   "guide_check": "15 Nov 2026: proof read line by line (correct). 29 Nov 2026: proof read again, both programs rerun (PASS to n = 10); Torelli's paper read (Definitions 1, 2, 10, the Catalan count): the bound follows from it by the shift b_i = a_i - 1; the live entry (revision #35) has neither the reference nor the resolution",
+   "prior_art": "NOT NEW: follows from Mauro Torelli, RAIRO-Inf. Theor. Appl. 40 (2006) 107-121 (binomial sequences are Goldbach sequences and are counted by Catalan numbers); A008932 cites the paper, A167809 does not; ours: the complete written proof and the translation",
+   "next": "ready: one edit with two %H lines when a draft slot is free: (1) Torelli's paper, as cited in A008932, with the first name spelled out; (2) the repository after promotion (title to say: a(n) >= Catalan(n), after Torelli's binomial sequences: proof and translation). No comment. The guide's decision on the doubt of 15 Nov: both, Torelli first",
    "owner": "guide",
    "history": [
     [
@@ -927,10 +927,13 @@
     [
      "2026-11-13",
      "repository built (core c5)"
+    ],
+    [
+     "2026-11-29",
+     "Torelli (2006) read by the guide: the bound follows from it; credit corrected in the repository; ready as a reference plus our write-up (29 Nov 2026 WITA)"
     ]
    ],
-   "source": null,
-   "doubt": "proof correct (guide and referee); the referee reports the bound follows from Torelli, RAIRO ITA 40 (2006), which A167809 does not cite. Open questions: confirm Torelli by reading it (the guide has not); then link our proof, propose Torelli as the reference, or both."
+   "source": null
   },
   {
    "id": "A075245-result",
