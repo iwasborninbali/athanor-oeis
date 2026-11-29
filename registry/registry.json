@@ -968,9 +968,9 @@
    "claim": null,
    "state": "verified",
    "certificate": "complete",
-   "guide_check": "15 Nov 2026: guide read proof.md line by line (correct) and replayed the referee's recurrence to n = 14 (PASS)",
+   "guide_check": "15 Nov 2026: guide read proof.md line by line (correct) and replayed the referee's recurrence to n = 14 (PASS); 29 Nov 2026, before submission: proof read again, both programs rerun with the stored outputs, live entry (revision #212) and prior art re-checked (MO 357765 still without an answer)",
    "prior_art": "Ordowski's 2015 conjecture still open in the entry; MathOverflow 357765 (2020) asks for its proof or disproof without a resolution; Axler (JIS 2019) and Cipolla's expansion are the analytic inputs; no earlier proof found",
-   "next": "submit as a link only (repository oeis-A007097 after promotion), no comment, when a draft slot is free",
+   "next": "ready: submit as one %H link line (repository oeis-A007097 after promotion), no comment, when a draft slot is free; repeat the live-entry read on that day",
    "owner": "guide",
    "history": [
     [
@@ -988,6 +988,10 @@
     [
      "2026-11-15",
      "certificate complete: guide's proof reading, referee to n = 14, prior art (MO 357765 unresolved)"
+    ],
+    [
+     "2026-11-29",
+     "pre-submission checks done by the guide (proof, programs, live entry, prior art)"
     ]
    ],
    "source": null
@@ -1084,9 +1088,9 @@
    "claim": null,
    "state": "verified",
    "certificate": "complete",
-   "guide_check": "15 Nov 2026: guide read proof.md line by line (correct) and replayed the independent referee's program (PASS)",
+   "guide_check": "15 Nov 2026: guide read proof.md line by line (correct) and replayed the independent referee's program (PASS); 29 Nov 2026, before submission: proof read again, both programs rerun with the stored outputs, live entry (revision #68) and prior art re-checked (MO 306760: one partial answer of 2024)",
    "prior_art": "Ligh and Wall (Fib. Quart. 1987) state the converse as Conjecture 1; Hagis (1990); MO 306760; no earlier statement of the reduction found",
-   "next": "submit as a link only, no comment, when a draft slot is free",
+   "next": "ready: submit as one %H link line (repository oeis-A064591 after promotion), no comment, when a draft slot is free; repeat the live-entry read on that day",
    "owner": "guide",
    "history": [
     [
@@ -1104,6 +1108,10 @@
     [
      "2026-11-15",
      "certificate complete: guide's reading, independent referee and replay, prior art (15 Nov 2026)"
+    ],
+    [
+     "2026-11-29",
+     "pre-submission checks done by the guide (proof, programs, live entry, prior art)"
     ]
    ],
    "source": null
