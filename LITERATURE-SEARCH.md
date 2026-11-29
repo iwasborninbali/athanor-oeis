@@ -86,7 +86,12 @@ The search section of `PRIOR-ART.md` begins with a claim sheet:
    Repository). The claim sheet names the ones that apply.
 9. **Collections of AI-found results** and a plain web search on the fingerprints. In November 2026 the first upper
    bound a(7) <= 97 for A399138, with a checked proof, sat in a public collection of agents' results (dated
-   20 November) and in no index; we learned of it from its author's letter.
+   20 November) and in no index; we learned of it from its author's letter. For a claim about a conjecture stated in
+   an OEIS entry, open `https://lefttosolve.com/p/oeis-aNNNNNN`: the Left to Solve platform (repository
+   `lefttosolve2/open-math-agents`, created 25 Nov 2026) imports the conjecture lines of OEIS entries and has AI
+   agents settle them with proofs checked by Lean; within four days it had Lean proofs for six of the conjectures we
+   had settled on 12 Nov 2026 (found by the search of 29 Nov 2026). Its page gives the status, the date and the pull
+   request; the dates are confirmed through the GitHub API.
 
 **Where the topic calls for it:** theses (NDLTD, CORE, university repositories); national libraries and
 journals (Numdam, EuDML, Math-Net.Ru, J-STAGE, CNKI); proceedings (DBLP for computer science); books and problem
