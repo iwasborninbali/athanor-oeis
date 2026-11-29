@@ -497,12 +497,16 @@
    "certificate": "partial",
    "guide_check": null,
    "prior_art": "Dinitz-Ostergard-Stinson (2012) through n = 12; Frank-Dinitz (2015): 11 <= D(13) <= 12",
-   "next": "ChatGPT agent recount of D(13) (thread verify-costas-d13, running); written review of the symmetry argument",
+   "next": "running at the lab's server since 29 Nov 2026 01:47 UTC: the ChatGPT agent's own program (exact.cpp of branch chatgpt/2026-11-13-costas-d13, read line by line by the guide: catalogue complete and in lexicographic order, D4-canonical first array, clique search with a colouring bound and a row pigeonhole bound), unchanged, from scratch, all 1616 roots (unit costas-n13k12, folder ~/research/costas-agent-run; it rings at the end). Controls done there: D(1..12) reproduced, 11 arrays found at order 13. On EXHAUSTED: review and merge the agent's branch, record the recount (RULES 4a.5) and the guide's check in the certificate; then the written review of the symmetry argument. The agent's own run in its container stopped at 821 of 1616 roots",
    "owner": "guide",
    "history": [
     [
      "2026-11-13",
      "repository built (core c1)"
+    ],
+    [
+     "2026-11-29",
+     "the agent's program reviewed by the guide and started at the lab's server for the full order-13 exclusion"
     ]
    ],
    "source": "athanor-combinatorics costas-d13/; Zenodo 10.5281/zenodo.24140011"
@@ -664,7 +668,7 @@
    "certificate": "partial",
    "guide_check": "rows equal the A398184 supporting file the guide checked",
    "prior_art": "A398184 supporting file (ours)",
-   "next": "decided (guide, 13 Nov 2026): yes, as the companion of A398580 (same grid, maximal subsets), rows n = 1..10, k = 1..2n; after the verified single sequences; write %N",
+   "next": "independent enumeration of rows n = 9 and 10 (the certificate's gap): the guide's own program from the definition, run at the lab's server after the Costas run frees the cores; then %N by the guide",
    "owner": "guide",
    "history": [
     [
@@ -739,7 +743,7 @@
    "certificate": "partial",
    "guide_check": null,
    "prior_art": "Austin Gibbons, github.com/AustinBGibbons/barnette RESULTS.md (July 2026), same table through 48 vertices; not in the OEIS",
-   "next": "independent census of the minimum for n = 28..46 (beyond the replayed range); credit Gibbons; guide: write %N",
+   "next": "independent census of the minimum for n = 28..46 (beyond the replayed range; plantri is an assumption to be stated or replaced); credit Gibbons; guide: write %N; after N7",
    "owner": "guide",
    "history": [
     [
@@ -1400,7 +1404,7 @@
    "certificate": "none",
    "guide_check": null,
    "prior_art": null,
-   "next": "reference already in the entry (Sondow 2014); open question: the Ordowski-Resta line (Jul 25 2018) still calls the power-sum criterion a conjecture",
+   "next": "29 Nov 2026 (guide): the Ordowski-Resta line is a theorem, a direct consequence of Lerch's formula (sum of Fermat quotients = Wilson quotient mod p), which is in Sondow's paper already linked from the entry; the live entry (revision #157) still says 'Conjecture'. To do: read Sondow's statement of Lerch's formula, write the three-line derivation and a numerical check, make the repository, then one %H link with a telling title; no comment",
    "owner": "guide",
    "history": [
     [
@@ -1454,7 +1458,7 @@
    "certificate": "none",
    "guide_check": null,
    "prior_art": null,
-   "next": "cross-reference to A339494 already present; open question: the conjecture T(n,2) = A000071(n+2) is still labelled a conjecture",
+   "next": "29 Nov 2026 (guide): the entry's %Y line already names A000071 as column 2 and A339494's comment gives the reason; the line still says 'Conjecture'. A proof is elementary (a base of k bricks has k+1 half-offset places for the upper bricks: T(n,2) = sum_j C(n-j+1, j) - 1 = F(n+2) - 1) but needs the exact definition from the source read and a brute-force count matching the table; low priority, after the candidates",
    "owner": "guide",
    "history": [
     [
