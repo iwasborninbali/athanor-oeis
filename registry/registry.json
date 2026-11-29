@@ -849,7 +849,7 @@
    "state": "proposed",
    "certificate": "complete",
    "guide_check": "15 Nov 2026: guide read proof.md line by line (correct, complete) and replayed the independent referee's C++ check through 5e7 (PASS); 29 Nov 2026, before submission: proof redone by hand, the three programs rerun on the lab's server, a check written anew to 20000, prior-art searches repeated",
-   "prior_art": "Cloitre's conjecture (A092506, 2018) still open in the entry; prime-only case in A171271; no earlier proof of the exact equivalence found (OEIS, arXiv, MO, MSE, web-indexed zbMATH; not exhaustive)",
+   "prior_art": "search of 29 Nov 2026: follows. Prime case classical (Křížek and Somer 2001, Theorem 3.2); the statement for all x: ours (public 12 Nov 2026) and a Lean proof on Left to Solve (27 Nov 2026)",
    "next": "wait for editors; answer notes by fixing the entry (no generated text in the discussion)",
    "owner": "guide",
    "history": [
@@ -876,6 +876,10 @@
     [
      "2026-11-28",
      "submitted (draft edit #91 of Sat Nov 28 14:24 EST 2026): one %H line added after Brent, the repository oeis-A092506 with the title 'Proof of Cloitre's conjecture on phi(x) + phi(x-1) = floor((3x-2)/2)'; no comment, no note"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): follows. Prime case classical (Křížek and Somer 2001, Theorem 3.2); the statement for all x: ours (public 12 Nov 2026) and a Lean proof on Left to Sol"
     ]
    ],
    "source": null
@@ -927,8 +931,8 @@
    "state": "verified",
    "certificate": "complete",
    "guide_check": "15 Nov 2026: proof read line by line (correct). 29 Nov 2026: proof read again, both programs rerun (PASS to n = 10); Torelli's paper read (Definitions 1, 2, 10, the Catalan count): the bound follows from it by the shift b_i = a_i - 1; the live entry (revision #35) has neither the reference nor the resolution",
-   "prior_art": "NOT NEW: follows from Mauro Torelli, RAIRO-Inf. Theor. Appl. 40 (2006) 107-121 (binomial sequences are Goldbach sequences and are counted by Catalan numbers); A008932 cites the paper, A167809 does not; ours: the complete written proof and the translation",
-   "next": "ready: one edit with two %H lines when a draft slot is free: (1) Torelli's paper, as cited in A008932, with the first name spelled out; (2) the repository after promotion (title to say: a(n) >= Catalan(n), after Torelli's binomial sequences: proof and translation). No comment. The guide's decision on the doubt of 15 Nov: both, Torelli first",
+   "prior_art": "search of 29 Nov 2026: known-present in the OEIS as a whole (A008932 cites Torelli 2006 and his 1996 preprint), missing in A167809; Left to Solve: a Lean proof accepted 29 Nov 2026",
+   "next": "changed by the search: one %H line only, Torelli's paper as cited in A008932 with the first name spelled out; the link to our write-up is withdrawn from the edit",
    "owner": "guide",
    "history": [
     [
@@ -946,6 +950,10 @@
     [
      "2026-11-29",
      "Torelli (2006) read by the guide: the bound follows from it; credit corrected in the repository; ready as a reference plus our write-up (29 Nov 2026 WITA)"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): known-present in the OEIS as a whole (A008932 cites Torelli 2006 and his 1996 preprint), missing in A167809; Left to Solve: a Lean proof accepted 29 N"
     ]
    ],
    "source": null
@@ -960,8 +968,8 @@
    "state": "verified",
    "certificate": "complete",
    "guide_check": "29 Nov 2026: proof.md read step by step and its numbers recomputed; the guide's own exact search for n = 3..2000 (divisors of q^2) finds exactly ten failures (409, 769, 1129, 1201, 1249, 1321, 1369, 1609, 1721, 1849, with d = 3..10) and agrees with the entry's own b-file at every n",
-   "prior_art": "the entry's own table (Hasler's b-file) already holds the values; the formula line and the comment of 2 Jul 2022 contradict it at the ten n; A257843 lists 409 for another reason; no earlier note of the failure found",
-   "next": "ready: one %H link to the repository after promotion (title to say: the conjectured formula a(n) = floor(n/4) + d with d <= 2 fails at ten n <= 2000, first at n = 409); no comment; when a draft slot is free. The guide's answer to the doubt of 15 Nov: a link line with a telling title needs no comment of ours; the editors or the author can then correct the two lines",
+   "prior_art": "search of 29 Nov 2026: partly-known. The values are in the entry's own b-file; the failure at 409 stated by us (public 12 Nov 2026) and, independently, refuted in Lean on Left to Solve (27-28 Nov 2026); the list of ten failures not found elsewhere",
+   "next": "ready after the search: one %H link to the repository after promotion (title: the conjectured formula fails at ten n <= 2000, first at n = 409); credit Hasler's b-file and name the Lean refutation in the write-up first; re-read the live entry and its drafts on the day",
    "owner": "guide",
    "history": [
     [
@@ -979,6 +987,10 @@
     [
      "2026-11-29",
      "the guide's own exact search to n = 2000 and reading of proof.md; certificate complete (29 Nov 2026 WITA)"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): partly-known. The values are in the entry's own b-file; the failure at 409 stated by us (public 12 Nov 2026) and, independently, refuted in Lean on Le"
     ]
    ],
    "source": null
@@ -1319,7 +1331,7 @@
    "state": "verified",
    "certificate": "complete",
    "guide_check": "29 Nov 2026: the guide read Madras's preprint (Section 2.3, Theorem 2.1, Section 3.4), checked the application (the ring of eight cells around a vacant cell is a proper pattern; fixed to free costs a factor of at most 8) and the live entries: A001419 (revision #81) has Mason's conjecture without the reference; A000105 has it with Peters's note and the reference",
-   "prior_art": "independent referee 15 Nov 2026: Madras, A pattern theorem for lattice clusters, Ann. Comb. 3 (1999), Theorem 2.1, eq. (16) supports the claim",
+   "prior_art": "search of 29 Nov 2026: known-present in A000105 (comment of Johann Peters, Jan 06 2024: a consequence of Madras's pattern theorem), missing in A001419",
    "next": "ready: one %H line, the same as in A000105 ('Neal Madras, A pattern theorem for lattice clusters, arXiv:math/9902161 [math.PR], 1999; Ann. Combin. 3 (1999), 357-384.'), before the Muller line; no comment (a note that the conjecture is settled would be Alex's own words); when a draft slot is free",
    "owner": "guide",
    "history": [
@@ -1334,6 +1346,10 @@
     [
      "2026-11-29",
      "the guide's own check: source read, application checked, live entry compared (29 Nov 2026 WITA); the entry lacks the reference"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): known-present in A000105 (comment of Johann Peters, Jan 06 2024: a consequence of Madras's pattern theorem), missing in A001419"
     ]
    ],
    "source": null
@@ -1410,7 +1426,7 @@
    "state": "verified",
    "certificate": "complete",
    "guide_check": "29 Nov 2026: the guide read Section VII, Theorem 3 of arXiv:2411.02251v1 himself (quoted in the certificate); the live entry (revision #56) has no links and states the zero region as a conjecture",
-   "prior_art": "independent referee 15 Nov 2026: Minevich, Cunningham, Karan and Gyllinsky, arXiv:2411.02251v1, Section VII, Theorem 3 proves the zero region and the two configurations; the entry states them but labels the zero region conjectural and does not cite the proof",
+   "prior_art": "search of 29 Nov 2026: known-missing (Minevich et al., arXiv:2411.02251, Theorem 3); Left to Solve: a Lean proof accepted 29 Nov 2026",
    "next": "submit as one %H line (the preprint), no comment, when a draft slot is free",
    "owner": "guide",
    "history": [
@@ -1425,6 +1441,10 @@
     [
      "2026-11-28",
      "certificate complete: Theorem 3 of arXiv:2411.02251 read by the guide; the reference is missing from the entry"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): known-missing (Minevich et al., arXiv:2411.02251, Theorem 3); Left to Solve: a Lean proof accepted 29 Nov 2026"
     ]
    ],
    "source": null
@@ -1472,8 +1492,8 @@
    "state": "verified",
    "certificate": "complete",
    "guide_check": "29 Nov 2026: the guide read Poonen and Rubinstein's definitions and Lemma 2 (arXiv:math/9508209v3, p. 8), checked the lemma's proof for odd p, wrote the complete argument as proof.md and checked every step; data agree at the primes up to 19; the live entry (revision #88) still calls the statement a conjecture",
-   "prior_art": "independent referee 15 Nov 2026: Poonen and Rubinstein (1998), Lemma 2 implies the prime case; the entry still calls it a conjecture and does not name them",
-   "next": "ready: one %H link to the repository after promotion (title to say: proof that a(p) = 1 for odd primes p, from Poonen and Rubinstein's lemma on vanishing sums of roots of unity); no comment; when a draft slot is free. The entry's formula lines already give the value; the link adds the proof and its source",
+   "prior_art": "search of 29 Nov 2026: known-present. A321415 states a(p) = 2 for the zero-sum multisets and the entry's own formula (Howroyd 2018) then gives a(p) = 1; proof source: Poonen and Rubinstein, Lemma 2",
+   "next": "changed by the search: no link to our repository. One %H reference line to Poonen and Rubinstein (arXiv:math/9508209; SIAM J. Discrete Math. 11 (1998), 135-156; see Lemma 2), in the form the OEIS already uses for that paper (copy it from an entry that cites it); low priority",
    "owner": "guide",
    "history": [
     [
@@ -1487,6 +1507,10 @@
     [
      "2026-11-29",
      "the guide's own check: source read, application checked, live entry compared (29 Nov 2026 WITA); the entry lacks the reference"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): known-present. A321415 states a(p) = 2 for the zero-sum multisets and the entry's own formula (Howroyd 2018) then gives a(p) = 1; proof source: Poonen"
     ]
    ],
    "source": null
