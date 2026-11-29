@@ -116,7 +116,7 @@ def main():
     zbls = set(re.findall(r"Zbl[: ]\s*(\d{4}\.\d{5})", text))
     anums = set(re.findall(r"\bA\d{6}\b", text))
     urls = set(u.rstrip(".,;)]>*_`") for u in re.findall(r"https?://[^\s\"<>|)\]]+", text))
-    urls = set(u for u in urls if not re.search(r"arxiv\.org|doi\.org|oeis\.org/A\d{6}$|zbmath\.org", u))
+    urls = set(u for u in urls if not re.search(r"arxiv\.org|doi\.org|oeis\.org/A\d{6}$|zbmath\.org|google\.com/s2/favicons", u))
     rows = []
     for k, v in sorted(arxiv(ax).items()):
         rows.append(("arXiv:" + k, v))

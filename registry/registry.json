@@ -1420,11 +1420,11 @@
    "kind": "reference",
    "title": "the Ordowski-Resta power-sum line is Lerch's formula (1905), stated in Sondow's linked paper",
    "claim": null,
-   "state": "verified",
+   "state": "not-for-oeis",
    "certificate": "complete",
    "guide_check": "29 Nov 2026: Sondow's statement of Lerch's formula read (arXiv:1110.3113v5, Section 2, formula (3)); the one-line derivation written (proof.md); numerical control for the 429 odd primes below 3000 (the sum is p - 1 mod p^2 exactly at 5, 13, 563); live entry (revision #157) still says 'Conjecture'",
-   "prior_art": "Lerch (Math. Ann. 60, 1905) through Sondow (CANT 2011/2012, Springer 2014; already linked from A007540); nothing new",
-   "next": "ready: one %H link to the repository after promotion (title to say: the power-sum criterion of 2018 is Lerch's formula of 1905); no comment; when a draft slot is free",
+   "prior_art": "search of 29 Nov 2026: known-present. Lerch 1905 (formula (4)); Nielsen 1914; Sondow arXiv:1110.3113 (3); OEIS A197632, A197630 (proof, 2019), A308963 (Eldar and Ordowski, 2019)",
+   "next": "none: known-present (see PRIOR-ART.md of the repository); correcting the label would be comment text",
    "owner": "guide",
    "history": [
     [
@@ -1438,6 +1438,10 @@
     [
      "2026-11-29",
      "repository made; source read, derivation written, numerical control (29 Nov 2026 WITA)"
+    ],
+    [
+     "2026-11-29",
+     "29 Nov 2026: literature search (LITERATURE-SEARCH.md), verdict known-present: Lerch's congruence (1905) is stated as a theorem in A197632 and A308963 and proved in A197630; A007540's line is a stale label. Nothing is submitted"
     ]
    ],
    "source": null
