@@ -533,8 +533,8 @@
    "state": "verified",
    "certificate": "complete",
    "guide_check": "own brute force agrees for n <= 8; ChatGPT agent recount n <= 12 (verify-lvn-walk-n12) reviewed and rerun by the guide, identical",
-   "prior_art": "no OEIS match; census of the graphs is A243393",
-   "next": "guide: write %N; queue as a new sequence (one at a time)",
+   "prior_art": "search of 29 Nov 2026 (one search for the four walk sequences): partly-known. The walk is Node Counting / LFV-v (Koenig 2010 open problem; Koenig, Szymanski and Liu 2001; Akash et al. 2017); the tables of exact values not found elsewhere; not in the OEIS",
+   "next": "after the search: guide writes %N under the literature's names (Node Counting, LFV-v), references Koenig (2010), Koenig, Szymanski and Liu (2001), Akash et al. (2017); queue as a new sequence (one at a time)",
    "owner": "guide",
    "history": [
     [
@@ -544,6 +544,10 @@
     [
      "2026-11-13",
      "verified: independent ChatGPT recount to n = 12, rerun by the guide"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): partly-known. The walk is Node Counting / LFV-v (Koenig 2010 open problem; Koenig, Szymanski and Liu 2001; Akash et al. 2017); the tables of exact val"
     ]
    ],
    "source": "athanor-learning-theory lfv-exploration/"
@@ -558,8 +562,8 @@
    "state": "verified",
    "certificate": "complete",
    "guide_check": "own brute force agrees for n <= 8; ChatGPT agent recount n <= 12 (verify-lvn-walk-n12) reviewed and rerun by the guide, identical",
-   "prior_art": "no OEIS match; census of the graphs is A243393",
-   "next": "guide: write %N; queue as a new sequence (one at a time)",
+   "prior_art": "search of 29 Nov 2026 (one search for the four walk sequences): partly-known. The walk is Node Counting / LFV-v (Koenig 2010 open problem; Koenig, Szymanski and Liu 2001; Akash et al. 2017); the tables of exact values not found elsewhere; not in the OEIS",
+   "next": "after the search: as the first walk sequence; state the convention a(1) = 0 in the name or a comment-free formula line",
    "owner": "guide",
    "history": [
     [
@@ -569,6 +573,10 @@
     [
      "2026-11-13",
      "verified: independent ChatGPT recount to n = 12, rerun by the guide"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): partly-known. The walk is Node Counting / LFV-v (Koenig 2010 open problem; Koenig, Szymanski and Liu 2001; Akash et al. 2017); the tables of exact val"
     ]
    ],
    "source": "athanor-learning-theory lfv-exploration/"
@@ -583,8 +591,8 @@
    "state": "verified",
    "certificate": "complete",
    "guide_check": "own brute force agrees for n <= 8; ChatGPT agent recount n <= 12 (verify-lvn-walk-n12) reviewed and rerun by the guide, identical",
-   "prior_art": "no OEIS match; census of the graphs is A243393",
-   "next": "guide: write %N; queue as a new sequence (one at a time)",
+   "prior_art": "search of 29 Nov 2026 (one search for the four walk sequences): partly-known. The walk is Node Counting / LFV-v (Koenig 2010 open problem; Koenig, Szymanski and Liu 2001; Akash et al. 2017); the tables of exact values not found elsewhere; not in the OEIS",
+   "next": "after the search: as the first walk sequence",
    "owner": "guide",
    "history": [
     [
@@ -594,6 +602,10 @@
     [
      "2026-11-13",
      "verified: independent ChatGPT recount to n = 12, rerun by the guide"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): partly-known. The walk is Node Counting / LFV-v (Koenig 2010 open problem; Koenig, Szymanski and Liu 2001; Akash et al. 2017); the tables of exact val"
     ]
    ],
    "source": "athanor-learning-theory lfv-exploration/"
@@ -608,8 +620,8 @@
    "state": "verified",
    "certificate": "complete",
    "guide_check": "own brute force agrees for n <= 8; ChatGPT agent recount n <= 12 (verify-lvn-walk-n12) reviewed and rerun by the guide, identical",
-   "prior_art": "no OEIS match; census of the graphs is A243393",
-   "next": "guide: write %N; queue as a new sequence (one at a time) (five terms only: maybe extend first)",
+   "prior_art": "search of 29 Nov 2026 (one search for the four walk sequences): partly-known. The walk is Node Counting / LFV-v (Koenig 2010 open problem; Koenig, Szymanski and Liu 2001; Akash et al. 2017); the tables of exact values not found elsewhere; not in the OEIS",
+   "next": "after the search: five terms only; not queued until extended",
    "owner": "guide",
    "history": [
     [
@@ -619,6 +631,10 @@
     [
      "2026-11-13",
      "verified: independent ChatGPT recount to n = 12, rerun by the guide"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): partly-known. The walk is Node Counting / LFV-v (Koenig 2010 open problem; Koenig, Szymanski and Liu 2001; Akash et al. 2017); the tables of exact val"
     ]
    ],
    "source": "athanor-learning-theory lfv-exploration/"
@@ -630,11 +646,11 @@
    "kind": "new-sequence",
    "title": "number of maximum no-four-coplanar point sets in the n X n X n grid",
    "claim": "1, 8, 16, 10960, 1768 (n = 1..5)",
-   "state": "verified",
+   "state": "not-for-oeis",
    "certificate": "complete",
    "guide_check": "own count (no4count.c) agrees for n = 1..5, including 1768 at n = 5 and no 14-point set",
-   "prior_art": "class counts are A280538 (1, 1, 232, 38, 36); labelled counts not in the OEIS",
-   "next": "guide: write %N; possible extension to n = 6 (A280538 has 36 classes at n = 6)",
+   "prior_art": "search of 29 Nov 2026: follows from the published classification up to symmetry by orbit sizes (48*225 + 24*6 + 16 = 10960; 48*36 + 24 + 16 = 1768)",
+   "next": "none: not submitted as a new sequence (five terms; follows from A280538's classification)",
    "owner": "guide",
    "history": [
     [
@@ -644,6 +660,10 @@
     [
      "2026-11-13",
      "verified: guide confirmed n = 5 with his own program"
+    ],
+    [
+     "2026-11-29",
+     "29 Nov 2026: literature search, verdict follows: the labelled counts are the published classification up to symmetry (A280538; Mathematics Stack Exchange 553431, 2013) read with orbit sizes; five terms. The guide's decision: not submitted as a new sequence"
     ]
    ],
    "source": "saturation (Aug 2026)"
@@ -779,8 +799,8 @@
    "state": "verified",
    "certificate": "complete",
    "guide_check": "own program (bsep.c) and a ChatGPT agent program agree at every order 8..52; graph counts = A007083",
-   "prior_art": "Alt, Payne, Schmidt and Wood (2016), Theorem 4: graphs where every Hamiltonian cycle has at least k faces of each colour on each side (the weaker one-class property S1 fails); the counts by order are not in the OEIS",
-   "next": "guide: write %N; queue as a new sequence (one at a time)",
+   "prior_art": "search of 29 Nov 2026: partly-known. The property is Feder and Subi's (ECCC TR06-015, 2006, Proposition 3 of the 2008 manuscript); graphs without such a cycle known from 46 vertices (Alt, Payne, Schmidt and Wood); the least order 40 and the counts for 40 to 52 vertices not found elsewhere",
+   "next": "after the search: guide writes %N as an enumeration of a known obstruction; references Feder and Subi, and Alt, Payne, Schmidt and Wood; queue as a new sequence (one at a time)",
    "owner": "guide",
    "history": [
     [
@@ -802,6 +822,10 @@
     [
      "2026-11-13",
      "verified to 52 vertices by two independent programs"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): partly-known. The property is Feder and Subi's (ECCC TR06-015, 2006, Proposition 3 of the 2008 manuscript); graphs without such a cycle known from 46 "
     ]
    ],
    "source": "barnette"
