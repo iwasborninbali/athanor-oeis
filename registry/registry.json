@@ -443,12 +443,12 @@
    "kind": "bounds",
    "title": "sixteen explicit sets above 3(p-1) for n = 2p, 106 <= n <= 802",
    "claim": "a(398) >= 616, a(502) >= 771, a(614) >= 948, a(802) >= 1226 are the largest verified sets we know; the rest are superseded",
-   "state": "verified",
+   "state": "not-for-oeis",
    "certificate": "complete",
    "guide_check": "two own checkers on all 16 sets; 158 third-party sets checked",
    "prior_art": "Zhang-Zhuang-Wang-Kaplan arXiv:2606.26399; kiro_conic on rStation (Oct 2026, coordinates verified); HJSW 1975",
-   "next": "decide whether a link to a table of verified lower bounds is worth submitting (mostly other people's sets for n <= 302)",
-   "owner": "Alex",
+   "next": "none: not for the OEIS (see history); the verified sets stay public in the repository",
+   "owner": "guide",
    "history": [
     [
      "2026-08-30",
@@ -457,6 +457,10 @@
     [
      "2026-11-13",
      "literature check: superseded for n <= 302; repository built"
+    ],
+    [
+     "2026-11-29",
+     "29 Nov 2026 (guide, by the charter of 4 Nov): not for the OEIS. For n <= 302 our sets are superseded by published ones (about 1.8n points); for n = 398..802 ours have about 1.54n points, below that trend, and larger sets are already reported. A link to such a table would be stale on arrival. The repository stays public"
     ]
    ],
    "source": null
