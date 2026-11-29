@@ -122,6 +122,11 @@ and can run the computation there.
 
 ## 5. Prior art
 
+**How the search is done is set in [`LITERATURE-SEARCH.md`](LITERATURE-SEARCH.md)** (29 Nov 2026): the questions a search
+must answer, the claim sheet, the required sources, the search log, two independent passes (the guide's and an agent's,
+the agent's blind), the check of every reference by the guide, the verdict for each claim, and when the search is repeated.
+A record's prior art counts as checked only when its search meets that document.
+
 `PRIOR-ART.md` records, with dates and exact queries: OEIS searches for the terms (also shifted and re-indexed) and for key
 words; the literature and public tables found, including preprints and archives of the last months; who established what first.
 The search is repeated just before submission. If someone else got there first, the entry credits them and our repository says
@@ -151,7 +156,7 @@ Before relying on third-party data, compare what was checked with the current ve
   interest to a human reader (a natural quantity, or a natural companion of an existing entry, not an artefact of our own
   ad hoc definitions); it has enough certain terms to be searchable (as a rule at least 8 to 10 nonzero terms); it is not an
   existing entry under another offset or indexing; and every term is covered by a complete certificate.
-- Before submitting: certificate complete, prior art re-checked, live entry re-read (someone may have edited it), registry updated.
+- Before submitting: certificate complete, prior art re-checked (`LITERATURE-SEARCH.md`, section 9), live entry re-read (someone may have edited it), registry updated.
 - After approval: registry updated, repository tagged and archived at Zenodo (the DOI goes into the registry and the README,
   not into the OEIS entry, which links the repository only).
 
