@@ -6,7 +6,7 @@ Idea: Aleksei Kudriashov (task dated 30 November 2026). Independent computation 
 
 - Circle-only maximum on n x n for n=1..7: 1,3,5,7,9,11,14, exact.
 - Circle-or-line maximum: 1,3,5,7,9,11,14, exact; agrees with the corrected A395821 definition and all seven supplied terms. The first delivery computed circle-only, not circle-or-line.
-- C (sphere OR plane): C(1)=1, C(2)=4, C(3)=8, C(4)=11, exact. 14 <= C(5) <= 17; 17 <= C(6) <= 24. C(3), C(4) agree with the reported literature values. The reported C(5)=14 has a reproduced lower bound, but not a completed optimality proof. The reported C(6)=18 has not yet been reproduced or excluded. No discrepancy proved. No computation for C(7)..C(10).
+- C (sphere OR plane): C(1)=1, C(2)=4, C(3)=8, C(4)=11, exact. 14 <= C(5) <= 16; 17 <= C(6) <= 24. C(3), C(4) agree with the reported literature values. The reported C(5)=14 has a reproduced lower bound, but not a completed optimality proof. The reported C(6)=18 has not yet been reproduced or excluded. No discrepancy proved. No computation for C(7)..C(10).
 - A (positive finite-radius spheres only): A(5)=17 exactly, closing the previous [17,21] interval. Prior A(1)..A(4)=1,4,9,12 and 20 <= A(6) <= 29 are unchanged.
 - B(n), maximum nonplanar A set: B(3)=8, B(4)=11, exact; 15 <= B(5) <= 17. All A-maximizers for n=3,4 are planar. Whether all A(5)-maximizers are planar is unresolved. The n=6 question is also open. n=1 is trivially planar; n=2 has both planar and nonplanar maximizers (a unit tetrahedron is nonplanar).
 
@@ -24,7 +24,7 @@ Search invariant: S is the selected set, D the candidate points individually com
 
 Symmetry: order points by descending lexicographic sorted absolute doubled coordinates relative to the cube centre, then lexicographic coordinates. In the lexicographically least sorted list among the 48 signed-coordinate-permutation images of a set, its first index must be the first representative of its orbit. Every initial prefix is itself lexicographically least among its images, since a smaller image of the prefix gives a smaller image of the whole list. First three selected points are increasing and canonicalized; thereafter arbitrary color order is allowed. Roots are indices 0,8,32,56,64,76,100,112,118,124 for n=5. Root ranges and second-point ranges are half-open. An interrupted root is not an UNSAT root; a SECOND line is emitted only after its whole second-point branch is exhausted.
 
-A(5) proof coverage at target 18: plus run roots 1..9 (half-open 1..10) completed; plus run root 0 completed second indices 1..18 before interruption, and only 1..11 are needed. Resume solver exhausted second indices 12..19 (12..20) and 20..124 (20..125). These ranges exhaust the canonical root 0 search; any index omitted by a cardinality bound has insufficient later points. Thus no nonplanar 18-set. The first report's planar5.cpp proves maximum 17 within all planes, replayed in this round, and its 17-point witness remains valid. Hence A(5)=17. Since any strict set of size>=5 is nonplanar, C(5)<=17 as well. The intermediate target-19 and target-21 searches are redundant after this proof.
+A(5) proof coverage at target 18: plus run roots 1..9 (half-open 1..10) completed; plus run root 0 completed second indices 1..18 before interruption, and only 1..11 are needed. Resume solver exhausted second indices 12..19 (12..20) and 20..124 (20..125). These ranges exhaust the canonical root 0 search; any index omitted by a cardinality bound has insufficient later points. Thus no nonplanar 18-set. The first report's planar5.cpp proves maximum 17 within all planes, replayed in this round, and its 17-point witness remains valid. Hence A(5)=17. Since any strict set of size>=5 is nonplanar, C(5)<=17 as well. The strict target-17 run with cubic2 completed root 0 seconds 1..18 before interruption (only 1..10 needed). cubic2resume finished root 0 seconds 11..18 and 19..124, and roots 1..9. These ranges cover all possibilities, proving C(5)<=16. The intermediate target-19 and target-21 searches are redundant after this proof.
 
 Independent checks: check2.py independently tests all required subsets of witnesses2.json by integer rank elimination, not geometric mask generation, and checks affine dimension of B witnesses. strict3.cpp (generated from the separate first-round independent3.cpp by replacing the five-point predicate with rank_of(eq,4)==4) exhausts all 2^27 subsets via immediate-subset DP. It gives C(3)=8 and 144 maximum sets, matching the new search maximum. All of these are replayable human-checkable computational proofs; no SAT solver, DRAT/LRAT, or formally checked proof was used. Greedy6.cpp is a deterministic seeded construction search only; failures are not upper bounds. The B(5)=15 witness size is a lower bound, not an exact term.
 
@@ -46,6 +46,10 @@ for n in 3 4; do if [ "$n" = 3 ]; then max=9; else max=12; fi; for k in "$max" "
 /usr/bin/time -p ./cubic2plus 5 0 18 0 1 1 12
 /usr/bin/time -p ./cubic2resume 5 0 18 0 1 12 20
 /usr/bin/time -p ./cubic2resume 5 0 18 0 1 20 125
+/usr/bin/time -p ./cubic2resume 5 1 17 0 1 1 11
+/usr/bin/time -p ./cubic2resume 5 1 17 0 1 11 19
+/usr/bin/time -p ./cubic2resume 5 1 17 0 1 19 125
+/usr/bin/time -p ./cubic2resume 5 1 17 1 10
 /usr/bin/time -p ./greedy6 6 1 200000 18 42
 /usr/bin/time -p ./greedy6 5 0 400000 15 2026
 sed 's/rank_of(eq,3)!=rank_of(eq,4)/rank_of(eq,4)==4/' ../independent3.cpp >strict3.cpp
@@ -59,4 +63,4 @@ The root-0 replay command restricted to 1..12 repeats the completed portion of t
 
 ## Limits and next step
 
-No claim C(5)=14 or C(6)=18 as exact; no proof yet B(5)=15. The target-15 C5 search was interrupted; the target-17 C5 searches also have unfinished branches unless explicitly listed as complete in RUNS2.log. Next resume the C target-17 exclusion, then target 16 and 15, and B target 17 and 16. For B target 17, earlier round-2 root-0 seconds 1..6 completed. These checkpointed branches can be replayed using cubic2resume. For C6, try additional seeded construction/local search or a larger exact solver. No active background work is promised. Lab guide review/replay is still required.
+No claim C(5)=14 or C(6)=18 as exact; no proof yet B(5)=15. The target-15 and target-16 C5 searches were interrupted. Target 17 is exhausted. Next complete C target 16 and 15, and B target 17 and 16. For C target 15, root 0 seconds 1..12 were completed; for C target 16, see RUNS2.log. For B target 17, earlier round-2 root-0 seconds 1..6 completed. These checkpointed branches can be replayed using cubic2resume. For C6, try additional seeded construction/local search or a larger exact solver. No active background work is promised. Lab guide review/replay is still required.
