@@ -942,11 +942,11 @@
    "kind": "correction",
    "title": "conjectured formula fails at n = 409 (10 failures up to 2000)",
    "claim": null,
-   "state": "candidate",
-   "certificate": "partial",
-   "guide_check": "15 Nov 2026: guide checked proof.md by hand (x = 103: mod-3 obstruction; x = 104: A = 7, B = 42536, d = 52, z = 4976712; x = 105 gives z = 7987770) and replayed the referee's scan to n = 5000 (28 failures, PASS)",
-   "prior_art": "Hasler's conjecture (2 Jul 2022) is contradicted by the entry's own table b075245.txt (x = 105 at n = 409); A257843 lists 409, 769, 1129, ... where the decompositions differ",
-   "next": "on hold with doubts (owner, 15 Nov 2026: every correction is valuable; decide later); see doubt",
+   "state": "verified",
+   "certificate": "complete",
+   "guide_check": "29 Nov 2026: proof.md read step by step and its numbers recomputed; the guide's own exact search for n = 3..2000 (divisors of q^2) finds exactly ten failures (409, 769, 1129, 1201, 1249, 1321, 1369, 1609, 1721, 1849, with d = 3..10) and agrees with the entry's own b-file at every n",
+   "prior_art": "the entry's own table (Hasler's b-file) already holds the values; the formula line and the comment of 2 Jul 2022 contradict it at the ten n; A257843 lists 409 for another reason; no earlier note of the failure found",
+   "next": "ready: one %H link to the repository after promotion (title to say: the conjectured formula a(n) = floor(n/4) + d with d <= 2 fails at ten n <= 2000, first at n = 409); no comment; when a draft slot is free. The guide's answer to the doubt of 15 Nov: a link line with a telling title needs no comment of ours; the editors or the author can then correct the two lines",
    "owner": "guide",
    "history": [
     [
@@ -960,10 +960,13 @@
     [
      "2026-11-13",
      "repository built (core c5)"
+    ],
+    [
+     "2026-11-29",
+     "the guide's own exact search to n = 2000 and reading of proof.md; certificate complete (29 Nov 2026 WITA)"
     ]
    ],
-   "source": null,
-   "doubt": "refutation correct (guide and referee, failures to n = 5000); but the entry's own table b075245.txt already shows x = 105 at n = 409 and A257843 lists 409, 769, 1129, ... Open question: how to point this out without a comment of our own."
+   "source": null
   },
   {
    "id": "A007097-result",
