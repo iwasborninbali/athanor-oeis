@@ -1180,7 +1180,7 @@
    "certificate": "complete",
    "guide_check": "15 Nov 2026: guide checked the four factor assignments by hand (correct) and replayed the referee's program (PASS)",
    "prior_art": "plus-half form known in special cases: Schoenfield's A340865 (2021, six divisors) and A349699 (2021, ten divisors); the sign error in A081978 (comment of 2014) was not found corrected",
-   "next": "on hold with doubts (owner, 15 Nov 2026: every correction is valuable; decide later); see doubt",
+   "next": "the guide's position (29 Nov 2026), told to Alex: of the four comment-level records this is the only one where the entry states something false (a formula that cannot give a prime; the entry's own example contradicts it). Planned as a correction of one sign in the formula, no text of ours, last in the queue, after the literature search of 29 Nov; dropped if Alex says so",
    "owner": "guide",
    "history": [
     [
@@ -1194,6 +1194,10 @@
     [
      "2026-11-15",
      "certificate complete: guide's reading, independent referee and replay, prior art (15 Nov 2026)"
+    ],
+    [
+     "2026-11-29",
+     "Alex proposed to drop comment-level edits; the guide keeps this one as a formula correction and says why"
     ]
    ],
    "source": null,
@@ -1206,11 +1210,11 @@
    "kind": "correction",
    "title": "remark on Pavlov's conjecture vs the bound 101^3*a(6)",
    "claim": null,
-   "state": "candidate",
+   "state": "not-for-oeis",
    "certificate": "complete",
    "guide_check": "15 Nov 2026: guide replayed the referee's check (PASS); arithmetic B = 101^3 a(6) confirmed",
    "prior_art": "the key calculation predates our note (independent referee, 15 Nov 2026); correcting the parenthetical is justified but not new",
-   "next": "on hold with doubts (owner, 15 Nov 2026: every correction is valuable; decide later); see doubt",
+   "next": "none: closed without an edit (comment-level; see history). The repository stays public as the record of the check",
    "owner": "guide",
    "history": [
     [
@@ -1220,6 +1224,10 @@
     [
      "2026-11-13",
      "repository built (core c6)"
+    ],
+    [
+     "2026-11-29",
+     "29 Nov 2026: closed without an edit. A remark on a parenthetical, the calculation predates us, and it could enter only as comment text. Alex's word of 29 Nov 2026 on comment-level edits; the guide agrees for this record"
     ]
    ],
    "source": null,
@@ -1232,12 +1240,12 @@
    "kind": "correction",
    "title": "asymptotic constants 0.944 / 2.570, not 0.90 / 2.54 (Simkin)",
    "claim": null,
-   "state": "candidate",
+   "state": "not-for-oeis",
    "certificate": "partial",
    "guide_check": "29 Nov 2026: Simkin's statement read (abstract), proof.md read and the arithmetic redone (the weak limit is alpha - 1: 0.939..0.945 by Simkin's own interval, 0.94400 by A359441; c = exp(alpha - 1) = 2.570), live entry (revision #335) compared: it has Simkin's theorem and the limit, and still shows 2.54 and 0.90 in Cloitre's line",
    "prior_art": "independent referee 15 Nov 2026: the logarithmic limit follows from Simkin's theorem and Stirling's formula; the converted constants were stated explicitly in 2025",
-   "next": "Alex: a short bracketed note on Cloitre's line in his own words (the weak conjecture holds with the constant A359441 - 1 = 0.944...; the strong one would need c = 2.570...), or nothing. The guide's view: worth one line; it cannot be a link",
-   "owner": "Alex",
+   "next": "none: closed without an edit (comment-level; see history). The repository stays public as the record of the check",
+   "owner": "guide",
    "history": [
     [
      "2026-11-12",
@@ -1246,6 +1254,10 @@
     [
      "2026-11-13",
      "repository built (core c6)"
+    ],
+    [
+     "2026-11-29",
+     "29 Nov 2026: closed without an edit. It could enter only as comment text; the entry already carries Simkin's theorem and the limit, so a reader has the right constants. Alex, 29 Nov 2026: «там где правка уровня \"поправить коммент\" или оставить свой коммент - выкидывай, по моему это мелочи»; the guide agrees for this record"
     ]
    ],
    "source": null,
@@ -1258,11 +1270,11 @@
    "kind": "correction",
    "title": "the 'Proof' assumes the Goormaghtigh conjecture (check Grantham 2024)",
    "claim": null,
-   "state": "candidate",
+   "state": "not-for-oeis",
    "certificate": "complete",
    "guide_check": "15 Nov 2026: guide read proof.md (conditional on Goormaghtigh; correct as a conditional argument) and replayed the referee's check (PASS)",
    "prior_art": "not new as mathematics (independent referee, 15 Nov 2026); the point is that the entry's 'Proof' assumes the Goormaghtigh conjecture (Grantham's finite bound does not remove it)",
-   "next": "on hold with doubts (owner, 15 Nov 2026: every correction is valuable; decide later); see doubt",
+   "next": "none: closed without an edit (comment-level; see history). The repository stays public as the record of the check",
    "owner": "guide",
    "history": [
     [
@@ -1272,6 +1284,10 @@
     [
      "2026-11-13",
      "repository built (core c6)"
+    ],
+    [
+     "2026-11-29",
+     "29 Nov 2026: closed without an edit. The comment itself names the Goormaghtigh conjecture it rests on; only the word 'Proof' is loose, and changing it would be comment text. Alex's word of 29 Nov 2026 on comment-level edits; the guide agrees for this record"
     ]
    ],
    "source": null,
