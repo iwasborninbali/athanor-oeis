@@ -501,11 +501,11 @@
    "kind": "new-sequence",
    "title": "maximum number of pairwise disjoint Costas arrays of order n",
    "claim": "1, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 11 (n = 1..13); D(13) = 11 is ours",
-   "state": "candidate",
-   "certificate": "partial",
+   "state": "verified",
+   "certificate": "complete",
    "guide_check": null,
    "prior_art": "search of 29 Nov 2026: partly-known. D(1..12): Dinitz, Östergård and Stinson (2012; presented 2010); 11 <= D(13) <= 12: Frank and Dinitz (2015), Table 3.1; D(13) = 11 not found elsewhere; control: our catalogue has the published numbers of disjoint pairs at orders 12 and 13 (11142006, 29478750)",
-   "next": "running at the lab's server since 29 Nov 2026 01:47 UTC: the ChatGPT agent's own program (exact.cpp of branch chatgpt/2026-11-13-costas-d13, read line by line by the guide: catalogue complete and in lexicographic order, D4-canonical first array, clique search with a colouring bound and a row pigeonhole bound), unchanged, from scratch, all 1616 roots (unit costas-n13k12, folder ~/research/costas-agent-run; it rings at the end). Controls done there: D(1..12) reproduced, 11 arrays found at order 13. On EXHAUSTED: review and merge the agent's branch, record the recount (RULES 4a.5) and the guide's check in the certificate; then the written review of the symmetry argument. The agent's own run in its container stopped at 821 of 1616 roots",
+   "next": "a new sequence, D(n) for n = 1..13; ours is D(13) <= 11, the rest is published (Dinitz, Östergård and Stinson 2012; Frank and Dinitz 2015 for 11 <= D(13) <= 12). To submit when a draft slot frees (three are open on 30 Nov 2026), after the conjecture results already verified; the name by the guide; references and the link to the repository; the live OEIS searched again on that day (LITERATURE-SEARCH.md, section 9)",
    "owner": "guide",
    "history": [
     [
@@ -519,6 +519,10 @@
     [
      "2026-11-29",
      "literature search (LITERATURE-SEARCH.md): partly-known; our graph has the published edge counts of Frank and Dinitz's Table 3.1"
+    ],
+    [
+     "2026-11-29",
+     "D(13) <= 11 confirmed by a second complete search: the ChatGPT agent's own program, run from scratch at the lab's server, 1616 of 1616 roots, no family of 12, 29,305,257,116 nodes; the guide's checks of the catalogue, the roots and the log; certificate complete (30 Nov 2026)"
     ]
    ],
    "source": "athanor-combinatorics costas-d13/; Zenodo 10.5281/zenodo.24140011"
