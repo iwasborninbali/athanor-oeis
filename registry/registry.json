@@ -890,8 +890,8 @@
    "state": "verified",
    "certificate": "complete",
    "guide_check": "29 Nov 2026: the guide read proof.md step by step (correct and complete) and ran his own finite check to N = 20,000,000 (even and odd minima, 24 printed terms of the entry); the two prior appearances of the key bijection (Oudra's formula of 8 Dec 2025 in A063725; a Math Stack Exchange comment of 24 May 2020) were read and are credited in PRIOR-ART.md",
-   "prior_art": "the bijection D(2m^2) = D(m^2) is known (A063725, Oudra 2025; MSE 3683854, 2020); no earlier proof of Schoenfield's conjecture itself found (not exhaustive)",
-   "next": "ready: one %H link to the repository after promotion (title to say: proof of Schoenfield's conjecture a(2k) = A093195(k), a(2k+1) = 2*A006339(k)^2); no comment; when a draft slot is free. The guide's decision on the doubt of 15 Nov: worth linking, because the entry still calls it a conjecture and no proof of the two identities is on record; the bijection is credited to its earlier appearances",
+   "prior_art": "search of 29 Nov 2026: follows from the classical doubling identity (Jacobi; Kronecker 1875; Dujella 2021; A063725, Oudra 2025); proofs of the two identities as stated: ours (public 12 Nov 2026) and a Lean proof on Left to Solve (28 Nov 2026)",
+   "next": "ready after the search: one %H link (title: proof of the conjecture of Jan 23 2022 from the classical doubling identity); before sending, the guide reads Dujella's Section 5.1 and credits Jacobi, Kronecker and Dujella in the write-up; re-read the live entry on the day",
    "owner": "guide",
    "history": [
     [
@@ -909,6 +909,10 @@
     [
      "2026-11-29",
      "the guide's own reading of proof.md and own finite check (29 Nov 2026 WITA); certificate complete"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): follows from the classical doubling identity (Jacobi; Kronecker 1875; Dujella 2021; A063725, Oudra 2025); proofs of the two identities as st"
     ]
    ],
    "source": null
@@ -989,8 +993,8 @@
    "state": "verified",
    "certificate": "complete",
    "guide_check": "15 Nov 2026: guide read proof.md line by line (correct) and replayed the referee's recurrence to n = 14 (PASS); 29 Nov 2026, before submission: proof read again, both programs rerun with the stored outputs, live entry (revision #212) and prior art re-checked (MO 357765 still without an answer)",
-   "prior_art": "Ordowski's 2015 conjecture still open in the entry; MathOverflow 357765 (2020) asks for its proof or disproof without a resolution; Axler (JIS 2019) and Cipolla's expansion are the analytic inputs; no earlier proof found",
-   "next": "ready: submit as one %H link line (repository oeis-A007097 after promotion), no comment, when a draft slot is free; repeat the live-entry read on that day",
+   "prior_art": "search of 29 Nov 2026: partly-known. Refutation: ours (public 12 Nov 2026) and, independently, a Lean-checked one on Left to Solve (28 Nov 2026); Aphelli, MSE answer 3941807 (2020), one log factor short; the asymptotic with log log: not found elsewhere",
+   "next": "ready after the search: one %H link line (repository oeis-A007097 after promotion), no comment, when a draft slot is free; the write-up now credits Aphelli (2020) and names the Lean refutation; re-read the live entry and its drafts on the day (the platform's people may submit their own link)",
    "owner": "guide",
    "history": [
     [
@@ -1012,6 +1016,10 @@
     [
      "2026-11-29",
      "pre-submission checks done by the guide (proof, programs, live entry, prior art)"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): partly-known. Refutation: ours (public 12 Nov 2026) and, independently, a Lean-checked one on Left to Solve (28 Nov 2026); Aphelli, MSE answ"
     ]
    ],
    "source": null
@@ -1112,8 +1120,8 @@
    "state": "verified",
    "certificate": "complete",
    "guide_check": "15 Nov 2026: guide read proof.md line by line (correct) and replayed the independent referee's program (PASS); 29 Nov 2026, before submission: proof read again, both programs rerun with the stored outputs, live entry (revision #68) and prior art re-checked (MO 306760: one partial answer of 2024)",
-   "prior_art": "Ligh and Wall (Fib. Quart. 1987) state the converse as Conjecture 1; Hagis (1990); MO 306760; no earlier statement of the reduction found",
-   "next": "ready: submit as one %H link line (repository oeis-A064591 after promotion), no comment, when a draft slot is free; repeat the live-entry read on that day",
+   "prior_art": "search of 29 Nov 2026: part (a) follows from classical facts and Lagneau's entries of 2013 (A139256, A224907, A225241); the reduction to Ligh-Wall plus no odd perfect numbers: not found elsewhere; Left to Solve lists the conjecture as open",
+   "next": "ready after the search, low priority: one %H link line (repository oeis-A064591 after promotion), no comment; credit Lagneau's 2013 entries in the write-up first; re-read the live entry on the day",
    "owner": "guide",
    "history": [
     [
@@ -1135,6 +1143,10 @@
     [
      "2026-11-29",
      "pre-submission checks done by the guide (proof, programs, live entry, prior art)"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): part (a) follows from classical facts and Lagneau's entries of 2013 (A139256, A224907, A225241); the reduction to Ligh-Wall plus no odd perf"
     ]
    ],
    "source": null
@@ -1365,7 +1377,7 @@
    "state": "verified",
    "certificate": "complete",
    "guide_check": "29 Nov 2026: the guide read arXiv:2609.39463v2 (formula (1.1), Corollary 1.2: for uniform {0,1} entries P(singular) = (1+o(1)) n^2 2^-n), checked that it is the entry's conjectured asymptotic, and compared the live entries: A046747 (revision #67) and A055165 do not cite it; A057982, the (-1,1) companion, cites it since Oct 2026. The preprint's proof was not checked",
-   "prior_art": "independent referee 15 Nov 2026: Hu, Song and Wu, arXiv:2609.39463v2, Corollary 1.2 states Pr(singular) = (1+o(1)) n^2 2^-n for {0,1} matrices, matching the entry's conjectured asymptotic; the same paper's {-1,1} result may already be recorded elsewhere in the OEIS",
+   "prior_art": "search of 29 Nov 2026: known-missing for this entry (A057982 has the reference); Irmatov's earlier claim (arXiv:2004.03400) is disputed (Jain, Sah and Sawhney, arXiv:2010.06554)",
    "next": "ready: one %H line in the form already accepted in A057982 ('Xuanang Hu, Zeyan Song, and Xinglong Wu, Sharp Singularity Asymptotics for Discrete Random Matrices, arXiv preprint arXiv:2609.39463 [math.PR], 2026. See Corollary 1.2.'), after Brent and Osborn; no comment; when a draft slot is free",
    "owner": "guide",
    "history": [
@@ -1380,6 +1392,10 @@
     [
      "2026-11-29",
      "the guide's own check: source read, application checked, live entry compared (29 Nov 2026 WITA); the entry lacks the reference"
+    ],
+    [
+     "2026-11-29",
+     "literature search (LITERATURE-SEARCH.md): known-missing for this entry (A057982 has the reference); Irmatov's earlier claim (arXiv:2004.03400) is disputed (Jain, Sah and Sawhney, arX"
     ]
    ],
    "source": null
