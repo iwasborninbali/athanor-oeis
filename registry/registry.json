@@ -503,7 +503,7 @@
    "claim": "1, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 11 (n = 1..13); D(13) = 11 is ours",
    "state": "verified",
    "certificate": "complete",
-   "guide_check": null,
+   "guide_check": "the agent's exact.cpp and enumerate.cpp read line by line; own check_catalogue.py (every array Costas from the definition, lexicographic, brute force for n <= 7, counts of A008404); own check_roots.py (the order-13 catalogue is closed under the eight symmetries, 1616 arrays are least in their orbit, and they are exactly the 1616 roots the log reports done; nodes sum to 29,305,257,116; no FOUND line); own edge_count.py (disjoint pairs at orders 12 and 13 equal Frank and Dinitz's Table 3.1); the full run started and read by the guide, 29-30 Nov 2026",
    "prior_art": "search of 29 Nov 2026: partly-known. D(1..12): Dinitz, Östergård and Stinson (2012; presented 2010); 11 <= D(13) <= 12: Frank and Dinitz (2015), Table 3.1; D(13) = 11 not found elsewhere; control: our catalogue has the published numbers of disjoint pairs at orders 12 and 13 (11142006, 29478750)",
    "next": "a new sequence, D(n) for n = 1..13; ours is D(13) <= 11, the rest is published (Dinitz, Östergård and Stinson 2012; Frank and Dinitz 2015 for 11 <= D(13) <= 12). To submit when a draft slot frees (three are open on 30 Nov 2026), after the conjecture results already verified; the name by the guide; references and the link to the repository; the live OEIS searched again on that day (LITERATURE-SEARCH.md, section 9)",
    "owner": "guide",
