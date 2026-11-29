@@ -876,11 +876,11 @@
    "kind": "proof",
    "title": "Schoenfield's identities proved (D(2m^2) = D(m^2))",
    "claim": null,
-   "state": "candidate",
-   "certificate": "partial",
-   "guide_check": "answer reviewed by the guide on 12 Nov 2026 (tasks/README.md); repository write-up not yet re-read",
-   "prior_art": "Schoenfield's formulas (A328151, Jan 2022) still labelled conjectures; Oudra's formula of 8 Dec 2025 in A063725/A143259 implies D(2m^2) = D(m^2); the bijection appears in a Math Stack Exchange comment (May 2020)",
-   "next": "on hold with doubts (owner, 15 Nov 2026: every correction is valuable; decide later); see doubt",
+   "state": "verified",
+   "certificate": "complete",
+   "guide_check": "29 Nov 2026: the guide read proof.md step by step (correct and complete) and ran his own finite check to N = 20,000,000 (even and odd minima, 24 printed terms of the entry); the two prior appearances of the key bijection (Oudra's formula of 8 Dec 2025 in A063725; a Math Stack Exchange comment of 24 May 2020) were read and are credited in PRIOR-ART.md",
+   "prior_art": "the bijection D(2m^2) = D(m^2) is known (A063725, Oudra 2025; MSE 3683854, 2020); no earlier proof of Schoenfield's conjecture itself found (not exhaustive)",
+   "next": "ready: one %H link to the repository after promotion (title to say: proof of Schoenfield's conjecture a(2k) = A093195(k), a(2k+1) = 2*A006339(k)^2); no comment; when a draft slot is free. The guide's decision on the doubt of 15 Nov: worth linking, because the entry still calls it a conjecture and no proof of the two identities is on record; the bijection is credited to its earlier appearances",
    "owner": "guide",
    "history": [
     [
@@ -894,10 +894,13 @@
     [
      "2026-11-13",
      "repository built (core c5)"
+    ],
+    [
+     "2026-11-29",
+     "the guide's own reading of proof.md and own finite check (29 Nov 2026 WITA); certificate complete"
     ]
    ],
-   "source": null,
-   "doubt": "proof correct (independent referee); but Oudra's formula of 8 Dec 2025 (A063725/A143259) implies D(2m^2) = D(m^2), and a Math Stack Exchange comment (May 2020) gives the same bijection. Open question: is a complete proof of both Schoenfield formulas still worth linking, with those credited? The guide has not yet read proof.md himself."
+   "source": null
   },
   {
    "id": "A167809-result",
