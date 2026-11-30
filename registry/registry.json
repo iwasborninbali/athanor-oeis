@@ -700,11 +700,11 @@
    "kind": "new-sequence",
    "title": "triangle: maximal no-three-in-line subsets of the n X n grid by size",
    "claim": "rows n = 1..10",
-   "state": "candidate",
-   "certificate": "partial",
-   "guide_check": "rows equal the A398184 supporting file the guide checked",
+   "state": "verified",
+   "certificate": "complete",
+   "guide_check": "both enumerators read line by line and replayed whole at the lab's home (n = 2..10; n = 10 in 512 shards each: 7,287,023,194,031 sets, 56,412,888,628 maximal, by both; every row equal to the table); the guide's own literal count for n = 1..6; controls: first entries = Table 1 of Aichholzer, Eppstein and Hainzl, last entries = A000755",
    "prior_art": "search of 29 Nov 2026: partly-known. Least sizes and numbers of smallest maximal sets published (Aichholzer, Eppstein and Hainzl, arXiv:2203.13170, Table 1; A277433); the largest is A000755; row sums A398184 (ours); entries in between not found elsewhere. Control: our first nonzero entries of rows 2..10 equal Table 1",
-   "next": "independent enumeration of rows n = 9 and 10 (the certificate's gap; their first entries now agree with the published Table 1): the guide's own program, after the Costas run frees the cores; then %N by the guide, citing Aichholzer, Eppstein and Hainzl and A277433",
+   "next": "a new OEIS sequence when a draft slot frees (three drafts are open): %N by the guide, citing Aichholzer, Eppstein and Hainzl and A277433; the literature search to be repeated first if more than 30 days have passed since 29 Nov 2026. Alex's word of 1 Dec 2026: no deeper mathematical research after the null-grid paper for now; a submission of verified work is his conveyor of 29 Nov, so this waits only for a slot and his order",
    "owner": "guide",
    "history": [
     [
@@ -718,6 +718,10 @@
     [
      "2026-11-29",
      "literature search (LITERATURE-SEARCH.md): partly-known. Least sizes and numbers of smallest maximal sets published (Aichholzer, Eppstein and Hainzl, arXiv:2203.13170, Table 1; A277433); the la"
+    ],
+    [
+     "2026-11-30",
+     "certificate complete: both enumerators replayed whole at home (n = 10: 512 shards each), read by the guide; the guide's literal count for n <= 6"
     ]
    ],
    "source": null
