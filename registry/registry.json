@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "rules": "../RULES.md",
  "records": [
   {
@@ -1799,12 +1799,12 @@
    "repo": "oeis-A______-no-five-on-a-sphere",
    "kind": "new-sequence",
    "title": "maximum number of points of the n X n X n grid with no five on a sphere (a plane is not a sphere)",
-   "claim": "1, 4, 9, 12, 17 (n = 1..5); 20 <= a(6) <= 29. Verified: n = 1..4. a(5) = 17: the witness and the planar half are checked twice; 'no 18 points outside a plane' rests on one program",
-   "state": "candidate",
-   "certificate": "partial",
-   "guide_check": "own SAT proofs with DRAT refutations accepted by drat-trim: a(2) <= 4, a(3) <= 9, a(4) <= 12 (18 planar questions and the non-planar one with one symmetry step), in a plane at most 17 for n = 5 (45 questions) and 20 for n = 6 (72 questions); every formula audited clause by clause by a second program of the guide's; every witness tested from the definition; the agent's programs read line by line and replayed from scratch with equal node counts, 30 Nov 2026",
+   "claim": "1, 4, 9, 12, 17 (n = 1..5), verified. Beside the claim: 20 <= a(6) <= 29; all maximum sets found lie in one plane",
+   "state": "verified",
+   "certificate": "complete",
+   "guide_check": "own SAT proofs with DRAT refutations accepted by drat-trim: a(2) <= 4, a(3) <= 9, a(4) <= 12 (18 planar questions and the non-planar one with one symmetry step), in a plane at most 17 for n = 5 (45 questions) and 20 for n = 6 (72 questions); every formula audited clause by clause by a second program of the guide's; every witness tested from the definition; both agents' programs read line by line and replayed whole with equal node counts; own check that the second agent's 1,953 parts cover every case; own count of the forbidden circles and spheres for n = 3, 4, 5 equal to the first agent's sums; own count 984 of the non-planar sets of eight points for n = 3, 30 Nov 2026",
    "prior_art": "search of 30 Nov 2026: the problem is known (Erdős and Purdy; Thiele 1995; this variant posed by Suk and White, arXiv:2412.02866, concluding remarks; the variant where a plane counts: PatternBoost arXiv:2411.00566, Georgiev, Gómez-Serrano, Tao and Wagner arXiv:2511.02864 Problem 6.60); exact values beyond n = 2: not-found; the terms 1, 4, 9, 12, 17 occur in ten OEIS entries, none about this; OEIS drafts not examined",
-   "next": "a second, separately written search of 'no non-planar admissible set of 18 points for n = 5' by a blind ChatGPT agent (verification/chatgpt/2026-11-30-nonplanar18/TASK.md); the guide reads and replays it; then the certificate can be complete for n = 1..5. How far to go beyond (n = 6 lies in [20, 29]) and what to do with the result is to be decided with Alex (his word of 30 Nov: after the first computations, together)",
+   "next": "a new sequence, a(n) for n = 1..5, to submit when a draft slot frees (three are open on 30 Nov 2026), after the conjecture results already verified and after N4-costas; the name by the guide; references Suk and White (arXiv:2412.02866) and the link to the repository; before it, the literature search repeated with the OEIS drafts (LITERATURE-SEARCH.md, section 9). Side 6 (a(6) in [20, 29]): one bounded attempt by agents after N7's certificate. Decided with Alex where it is his: his word of 30 Nov, after the first computations, together",
    "owner": "guide",
    "history": [
     [
@@ -1814,6 +1814,10 @@
     [
      "2026-11-30",
      "the guide's own proofs for n <= 4 and for the planar half at n = 5, 6; the agent's programs read and replayed; repository built; certificate partial"
+    ],
+    [
+     "2026-11-30",
+     "a(5) = 17 confirmed: a second, separately written exhaustive search by a second ChatGPT agent (1,953 parts, 464,020,460 nodes, no non-planar set of 18 points), read, its ledger checked and replayed whole by the guide; certificate complete for n = 1..5"
     ]
    ],
    "source": "athanor-oeis tasks/2026-11-30-no-five-cospherical/"
