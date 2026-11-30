@@ -101,6 +101,14 @@ and can run the computation there.
    each reply computes as much as fits (about 10-20 minutes), saves a checkpoint, and reports what fraction is done; the
    guide continues it with `cgpt thread verify-<slug> "continue from the checkpoint"` until it is finished. If the checkpoint
    is lost (container reset), the agent says so and restarts from the last state it reported.
+   **Several agents at once** (Alex, 30 Nov 2026: «Ты можешь счет разбить на части и дать агентам чатгпт - у них есть же
+   ядра»): a long run may be split among several agents, one thread each, four cores each, each with its list of
+   pieces and a ledger kept by the guide from the agents' logs. Observed that day: this works only when every piece
+   fits one reply, about 20 minutes of one core; a program whose pieces are larger must first be split finer by its
+   author (a search stopped at 51 of 120 pieces because the middle ones needed 25 minutes and more). Source files go to
+   the worker agents as attachments (`--attach`), with their SHA-256 in the brief and a small self-test with a known
+   output: a file that an agent copied to its disk through the GitHub connector arrived altered, and only the hash
+   showed it.
 4. **What comes back: everything at once, pushed to git.** (Alex, 13 Nov 2026.) The agent pushes its results through
    ChatGPT's GitHub connector to a new branch `chatgpt/<date>-<slug>` of the candidate's repository (a fork of our own
    repository is not possible through the connector, which acts as the same account, so the branch plays the fork), into
