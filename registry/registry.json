@@ -324,6 +324,10 @@
     [
      "2026-12-02",
      "another contributor, Zihan Zhuang, edited the pending draft (edits #50 to #55, Wed Dec 02 13:54 to 14:02 EST 2026) and proposed it again: a comment line 'a(7) >= 74, as witnessed by a 74-point configuration with no three collinear points, invariant under swapping the first two coordinates' under his name and a link to github.com/Solidarity31/AI4M (commit 33910dfb, grid7-74); our line for Edd Withers is unchanged in the draft; the guide fetched witness74.txt (sha256 e4f6d02f...) as data and checked it with the lab's own checker tools/check_witnesses_guide.py: 74 distinct points in the 7 X 7 X 7 grid, no three collinear, invariant under the swap (10 points with x = y, 32 pairs): so 74 <= a(7) <= 90; his code was not run"
+    ],
+    [
+     "2026-12-02",
+     "an editor, Andrew Howroyd, edited the draft (edits #56 and #57, Wed Dec 02 14:14 EST 2026): Zihan Zhuang's comment shortened to 'a(7) >= 74. - Zihan Zhuang, Dec 02 2026', his link kept, the draft proposed again; our line for Edd Withers unchanged; no note in the discussion"
     ]
    ],
    "source": "https://github.com/eddwithers/VeritasX/tree/0619155eb4a168f8634c083fa56d8b0069e8018c/known-knowns/no-three-collinear-cube-a399138/2026-11-20-anonymous-bacd0335-581ba695"
