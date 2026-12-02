@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "rules": "../RULES.md",
  "records": [
   {
@@ -320,6 +320,10 @@
     [
      "2026-11-29",
      "submitted (draft edit #48 of Sat Nov 28 20:07 EST 2026): one %H line added after the Weisstein line: 'Edd Withers, <pinned link> a(7) <= 97: the 7x7x7 no-three-in-line cube ceiling drops below 98, GitHub, 2026.'; no comment"
+    ],
+    [
+     "2026-12-02",
+     "another contributor, Zihan Zhuang, edited the pending draft (edits #50 to #55, Wed Dec 02 13:54 to 14:02 EST 2026) and proposed it again: a comment line 'a(7) >= 74, as witnessed by a 74-point configuration with no three collinear points, invariant under swapping the first two coordinates' under his name and a link to github.com/Solidarity31/AI4M (commit 33910dfb, grid7-74); our line for Edd Withers is unchanged in the draft; the guide fetched witness74.txt (sha256 e4f6d02f...) as data and checked it with the lab's own checker tools/check_witnesses_guide.py: 74 distinct points in the 7 X 7 X 7 grid, no three collinear, invariant under the swap (10 points with x = y, 32 pairs): so 74 <= a(7) <= 90; his code was not run"
     ]
    ],
    "source": "https://github.com/eddwithers/VeritasX/tree/0619155eb4a168f8634c083fa56d8b0069e8018c/known-knowns/no-three-collinear-cube-a399138/2026-11-20-anonymous-bacd0335-581ba695"
