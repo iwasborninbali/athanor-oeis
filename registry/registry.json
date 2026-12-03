@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "rules": "../RULES.md",
  "records": [
   {
@@ -1107,11 +1107,11 @@
    "kind": "correction",
    "title": "Fence conjecture fails at m = n = 74 (Erdos 1947)",
    "claim": null,
-   "state": "proposed",
+   "state": "approved",
    "certificate": "complete",
    "guide_check": "15 Nov 2026: guide read proof.md line by line (correct) and replayed the independent referee's program (PASS); 29 Nov 2026, before submission: the three programs rerun on the lab's server, an exact computation written anew (T(216,74), the bound, 2 C(B,74) < 2^2701; 74 is the first diagonal index), prior-art searches repeated",
    "prior_art": "search of 29 Nov 2026: follows from classical bounds (Erdős 1947; Spencer 1975 gives m = n = 71: the agent's observation, recomputed). History: equality version on MSE 4812195 (22 Nov 2023), refuted by Lavrov (27 Nov 2023). The upper-bound version: ours (public 12 Nov 2026) and a Lean refutation on Left to Solve (28 Nov 2026)",
-   "next": "wait for editors; answer notes by fixing the entry (no generated text in the discussion)",
+   "next": null,
    "owner": "guide",
    "history": [
     [
@@ -1149,6 +1149,10 @@
     [
      "2026-12-01",
      "an editor (Robert C. Lyons, edits #94 and #95 of Mon Nov 30 22:12 EST 2026) moved the link to Greenwood and Gleason into alphabetical order in the same draft and set it back to proposed; our line untouched; no note"
+    ],
+    [
+     "2026-12-03",
+     "approved: live revision #97 of Wed Dec 02 21:11:46 EST 2026 carries our %H line (Aleksei Kudriashov, The fence conjecture fails at m = n = 74, GitHub, 2026), read in the live entry by the guide on 3 Dec 2026 10:20 WITA; no note from an editor"
     ]
    ],
    "source": null
