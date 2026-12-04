@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "rules": "../RULES.md",
  "records": [
   {
@@ -910,12 +910,12 @@
    "kind": "proof",
    "title": "Cloitre's conjecture proved (iff x = 2 or a Fermat prime)",
    "claim": null,
-   "state": "proposed",
+   "state": "approved",
    "certificate": "complete",
    "guide_check": "15 Nov 2026: guide read proof.md line by line (correct, complete) and replayed the independent referee's C++ check through 5e7 (PASS); 29 Nov 2026, before submission: proof redone by hand, the three programs rerun on the lab's server, a check written anew to 20000, prior-art searches repeated",
    "prior_art": "search of 29 Nov 2026: follows. Prime case classical (Křížek and Somer 2001, Theorem 3.2); the statement for all x: ours (public 12 Nov 2026) and a Lean proof on Left to Solve (27 Nov 2026)",
-   "next": "wait for editors; answer notes by fixing the entry (no generated text in the discussion)",
-   "owner": "guide",
+   "next": null,
+   "owner": "-",
    "history": [
     [
      "2026-11-12",
@@ -944,6 +944,10 @@
     [
      "2026-11-29",
      "literature search (LITERATURE-SEARCH.md): follows. Prime case classical (Křížek and Somer 2001, Theorem 3.2); the statement for all x: ours (public 12 Nov 2026) and a Lean proof on Left to Sol"
+    ],
+    [
+     "2026-12-04",
+     "approved and live (revision #93, Sean A. Irvine, Thu Dec 03 22:57:36 EST 2026): our %H line stands unchanged between Brent and Weisstein; no editor's note"
     ]
    ],
    "source": null
