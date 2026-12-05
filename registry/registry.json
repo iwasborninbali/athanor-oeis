@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "rules": "../RULES.md",
  "records": [
   {
@@ -302,11 +302,11 @@
    "kind": "reference",
    "title": "link to Edd Withers's package for a(7) <= 97, under his name (credit for the first bound below 98)",
    "claim": "a(7) <= 97 (Edd Withers, 20 Nov 2026)",
-   "state": "proposed",
+   "state": "approved",
    "certificate": "complete",
    "guide_check": "the package was read on 28 Nov 2026; its CNF for 98 points equals the guide's own clause for clause (compared again on 29 Nov with the file at the pinned commit) and the guide's DRAT proof is accepted by drat-trim against it; the pinned commit 0619155 is the head and only commit of pull request 1207; all 21 files fetched and checked against the package's SHA256SUMS (tools/a7_upper/fetch_withers_package.sh, log of 29 Nov 2026); certificate: third section of CERTIFICATE.md, verdict complete",
    "prior_art": "his is the first bound below 2 n^2 = 98 that we know of (PRIOR-ART.md); he agreed by e-mail on 28 Nov 2026 to be named in the repository and the OEIS entry",
-   "next": "wait for editors; answer notes by fixing the entry (no generated text in the discussion); tell Edd Withers when it is approved or changed",
+   "next": "nothing open; a short note to Edd Withers that the line is live waits for Alex's word (a letter in his name)",
    "owner": "guide",
    "history": [
     [
@@ -328,6 +328,10 @@
     [
      "2026-12-02",
      "an editor, Andrew Howroyd, edited the draft (edits #56 and #57, Wed Dec 02 14:14 EST 2026): Zihan Zhuang's comment shortened to 'a(7) >= 74. - Zihan Zhuang, Dec 02 2026', his link kept, the draft proposed again; our line for Edd Withers unchanged; no note in the discussion"
+    ],
+    [
+     "2026-12-05",
+     "approved: the live entry (revision #59 of Dec 05 2026 01:21 EST) has our link line for Edd Withers ('a(7) <= 97 ...') unchanged, and Zihan Zhuang's comment 'a(7) >= 74' with his link; no editor's note; seen by the watcher 2026-12-05 06:29 UTC"
     ]
    ],
    "source": "https://github.com/eddwithers/VeritasX/tree/0619155eb4a168f8634c083fa56d8b0069e8018c/known-knowns/no-three-collinear-cube-a399138/2026-11-20-anonymous-bacd0335-581ba695"
